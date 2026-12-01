@@ -677,7 +677,8 @@ const html = `<meta charset="utf-8">
  <span class="stamp">🔄 עודכן לאחרונה: ${esc(dFull)}</span>
  <div class="note">${esc(note)}</div>
  <div class="sub">מנהל/ת מערכות מידע · מנמ"ר · CIO · מנהל/ת טכנולוגיות · מנהל/ת אפליקציות · IT/IS Manager &nbsp;|&nbsp; ממוין לפי מרחק מצרופה · רץ אוטומטית ב-GitHub Actions</div>
- <div style="margin-top:8px;font-size:14px"><a href="guide.html" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none">📘 לביצוע שינויים בפיתוח ↗</a></div>
+ <div style="margin-top:8px;font-size:14px"><a href="guide.html" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none">📘 לביצוע שינויים בפיתוח ↗</a>
+  &nbsp;·&nbsp; <a href="https://github.com/ESTISHEMTOV/jobs/actions/workflows/daily-jobs.yml" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;text-decoration:none;border:1px solid var(--accent);border-radius:999px;padding:2px 12px">🔄 רענון עכשיו (ב-GitHub) ↗</a></div>
 </div></header>
 <div class="wrap">
  <div class="filters" id="filters">
@@ -698,7 +699,7 @@ const html = `<meta charset="utf-8">
  <table><thead><tr><th>שם המשרה</th><th>תיאור התפקיד</th><th>מיקום</th><th>היברידי</th><th>אתר המקור</th><th>שם החברה</th><th>הופיע בעבר?</th></tr></thead>
   <tbody>${rowsHtml(sorted.filter(j => j.km > NEAR_KM && j.hybrid !== 'yes'))}</tbody></table>
 </div>
-<footer>הנתונים נאספים אוטומטית — מומלץ לוודא כל מודעה במקור לפני הגשה. המרחקים אומדן אווירי מצרופה.<br>רץ 3 פעמים ביום ב-GitHub Actions (Gemini), ללא תלות בחשבונות חיצוניים.</footer>
+<footer>הנתונים נאספים אוטומטית — מומלץ לוודא כל מודעה במקור לפני הגשה. המרחקים אומדן אווירי מצרופה.<br>מתעדכן עד 10:00, 13:00 ו-17:00 (GitHub Actions + Gemini), ואפשר לרענן ידנית: "רענון עכשיו" ← Run workflow ב-GitHub.</footer>
 <script>
  const countEl=document.getElementById('count');
  function apply(f){let n=0;document.querySelectorAll('tbody tr').forEach(tr=>{if(!tr.dataset.src&&f!=='all'){return;}let s=true;
