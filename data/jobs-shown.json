@@ -1,5 +1,82 @@
 [
  {
+  "title": "IT & Information Systems Manager",
+  "company": "חסוי",
+  "location": "תל אביב",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "ניהול תשתיות IT, מערכות עסקיות ואבטחת מידע",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39193298/310f9622/",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "סגן/ית מנהל מערכות מידע",
+  "company": "חסוי",
+  "location": "מרכז",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "שותפות בניהול אגף מערכות מידע והובלת פרויקטים טכנולוגיים",
+  "source": "השועלה",
+  "url": "https://app.civi.co.il/?promos&lang=he&id=LNTRFP75FN&src=9601&fallback=1&p=1&r=20&o=date_opened%2Cd&f=job_code,1021%2B1012&l=",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע",
+  "company": "דנאל - שרון",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "יישום וניהול מערכת Priority ERP, ניהול שוטף ושיפור המערכת.",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9925568",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "מנהל /ת מערכות מידע - אזה\"ת צפוני קיסריה",
+  "company": "חברה חסויה",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "ניהול צוות מערכות מידע, אחריות על מערכות המידע בארגון והובלת שיפור תהליכים.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8870497",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "סגן מנהל מערכות מידע - קיסריה",
+  "company": "חברה חסויה",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "תפקיד מרכזי בניהול מערך תפעול וטכנולוגיה, הטמעת ארכיטקטורה וניהול צוות עובדים.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8895404",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "IT Information Systems Manager",
+  "company": "אנדימד מדיקל בע\"מ",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "אחריות כוללת על כלל המערכות האפליקטיביות והטכנולוגיות לרבות ERP ותשתיות.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925546",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "מנהל /ת פרויקטים טכנולוגיים - CRM, אינטגרציות ופתרונות דיגיטליים",
+  "company": "חברה חסויה",
+  "location": "חיפה",
+  "km": 25,
+  "hybrid": "yes",
+  "desc": "הובלת פרויקטים מגוונים מ-CRM ואוטומציה ועד אינטגרציות ומסחר מקוון ו-AI.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8886341",
+  "lastReal": "2026-12-02"
+ },
+ {
   "title": "סגן/ית מנהל מערכות מידע",
   "company": "חברה מובילה בתחום הנדל\"ן והפיתוח העסקי",
   "location": "מרחוק/היברידי",
@@ -52,39 +129,6 @@
   "desc": "הובלת התשתית הטכנולוגית, ניהול מערכות הליבה והנעת התייעלות בארגון.",
   "source": "JobMaster",
   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9934931",
-  "lastReal": "2026-12-02"
- },
- {
-  "title": "מנהל /ת מערכות מידע - אזה\"ת צפוני קיסריה",
-  "company": "חברה תעשייתית",
-  "location": "קיסריה",
-  "km": 12,
-  "hybrid": "na",
-  "desc": "ניהול צוות מערכות מידע ואחריות על מערכות המידע כולל Priority בארגון תעשייתי בקיסריה",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8870497",
-  "lastReal": "2026-12-02"
- },
- {
-  "title": "סגן מנהל מערכות מידע - קיסריה",
-  "company": "חברה חסויה",
-  "location": "קיסריה",
-  "km": 12,
-  "hybrid": "na",
-  "desc": "שותפות בניהול מערך אגף תפעול וטכנולוגיה, הובלת תהליכים אוטומטיים וניהול צוות",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8895404",
-  "lastReal": "2026-12-02"
- },
- {
-  "title": "IT Information Systems Manager",
-  "company": "אנדימד מדיקל בע\"מ",
-  "location": "קיסריה",
-  "km": 12,
-  "hybrid": "na",
-  "desc": "אחריות כוללת על מערכות אפליקטיביות וטכנולוגיות, ERP, תשתיות ו-BI בחברה גלובלית",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925546",
   "lastReal": "2026-12-02"
  },
  {
@@ -268,7 +312,7 @@
   "company": "Oriient",
   "location": "Tel Aviv District, Israel",
   "km": 65,
-  "hybrid": "yes",
+  "hybrid": "na",
   "desc": "Leading the IT function for a company.",
   "source": "LinkedIn",
   "url": "https://il.linkedin.com/jobs/view/it-manager-at-oriient-4492397020",
@@ -371,17 +415,6 @@
   "desc": "ניהול והובלה מקצועית של צוות מערכות מידע ואפליקציות, אחריות על תחזוקה, שיפור, פיתוח והטמעה של מערכות מידע.",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8896415",
-  "lastReal": "2026-12-01"
- },
- {
-  "title": "IT & Information Systems Manager",
-  "company": "חסוי",
-  "location": "תל אביב",
-  "km": 65,
-  "hybrid": "yes",
-  "desc": "Lead our IT infrastructure, business systems, and security operations at our Center district site. Combines strategic leadership with hands-on execution.",
-  "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39193298/310f9622/",
   "lastReal": "2026-12-01"
  },
  {
@@ -635,6 +668,61 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8926663",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע לחברה תעשייתית יצרנית באשקלון",
+  "company": "ראייה עסקית רחבה, יכולות ניהול והובלת שי",
+  "location": "לא צוין",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "ראייה עסקית רחבה, יכולות ניהול והובלת שינוי, שייקח/תיקח חלק מרכזי בקידום הארגון.... הגש מועמדות שמור למועדפים ",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9858888",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "business applications manager",
+  "company": "",
+  "location": "Tel Aviv",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8900487",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "IT Manager",
+  "company": "",
+  "location": "Tel Aviv",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "IT Manager",
+  "company": "",
+  "location": "Petah Tikva",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921084",
+  "lastReal": "2026-12-02"
+ },
+ {
+  "title": "IT Manager",
+  "company": "",
+  "location": "Tel Aviv",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
   "lastReal": "2026-12-02"
  }
 ]
