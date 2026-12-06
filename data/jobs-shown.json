@@ -5,7 +5,7 @@
   "location": "נתניה",
   "km": 38,
   "hybrid": "na",
-  "desc": "שותפות בניהול אגף מערכות המידע, פרויקטים טכנולוגיים וטרנספורמציה דיגיטלית.",
+  "desc": "שותפות בניהול אגף מערכות המידע, הובלת פרויקטים וטרנספורמציה דיגיטלית.",
   "source": "השועלה",
   "url": "https://www.drushim.co.il/job/39049221/cad29d47/",
   "lastReal": "2026-12-06"
@@ -16,9 +16,42 @@
   "location": "נתניה",
   "km": 38,
   "hybrid": "na",
-  "desc": "ניהול מערכות מידע בחברת מזון תעשייתית עם דגש על Priority.",
+  "desc": "ניהול מערכות מידע וצוות IT בחברת מזון תעשייתית.",
   "source": "עץ השדה",
   "url": "https://www.ezsade.co.il/copy-of-%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%9E%D7%95%D7%AA%D7%92-%D7%95%D7%90%D7%99%D7%99%D7%A7%D7%95%D7%9E%D7%A8%D7%A1",
+  "lastReal": "2026-12-06"
+ },
+ {
+  "title": "IT Information Systems Manager",
+  "company": "אנדימד מדיקל בע\"מ",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "אחריות כוללת על מערכות אפליקטיביות, תשתיות ו-ERP.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925546",
+  "lastReal": "2026-12-06"
+ },
+ {
+  "title": "מנהל/ת תפעול ומערכות מידע לחברת IT מובילה",
+  "company": "טכנו-רצף",
+  "location": "חדרה",
+  "km": 15,
+  "hybrid": "na",
+  "desc": "ניהול תהליכי רכש, בקרה, מלאי ומערכת Priority בחברת טכנולוגיה ומחשוב.",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39202475/e0239e7b/",
+  "lastReal": "2026-12-06"
+ },
+ {
+  "title": "סגן מנהל מערכות מידע",
+  "company": "חברה מובילה בתחום הנדל\"ן",
+  "location": "נתניה",
+  "km": 20,
+  "hybrid": "na",
+  "desc": "שותפות בניהול אגף מערכות מידע, פרויקטים טכנולוגיים וטרנספורמציה דיגיטלית.",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39225370/e8e8292b/",
   "lastReal": "2026-12-06"
  },
  {
@@ -63,17 +96,6 @@
   "desc": "הובלת הדיגיטציה ושילוב פתרונות AI בחברות קבוצת תעשייה יצרנית.",
   "source": "דרושים",
   "url": "https://www.drushim.co.il/job/39291186/adbd0e17/",
-  "lastReal": "2026-12-06"
- },
- {
-  "title": "IT Information Systems Manager",
-  "company": "אנדימד מדיקל בע\"מ",
-  "location": "קיסריה",
-  "km": 10,
-  "hybrid": "na",
-  "desc": "אחריות כוללת על מערכות אפליקטיביות, תשתיות IT, ERP וענן לחברה גלובלית.",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925546",
   "lastReal": "2026-12-06"
  },
  {
@@ -396,17 +418,6 @@
   "lastReal": "2026-12-06"
  },
  {
-  "title": "דרוש /ה מנהל /ת מערכות מידע - שוהם",
-  "company": "",
-  "location": "פתח תקווה",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8928113",
-  "lastReal": "2026-12-06"
- },
- {
   "title": "מנהל /ת מערכות מידע ותשתיות IT - כוכב יאיר",
   "company": "",
   "location": "כפר סבא",
@@ -418,14 +429,14 @@
   "lastReal": "2026-12-06"
  },
  {
-  "title": "IT Manager",
+  "title": "business applications manager",
   "company": "",
   "location": "Tel Aviv",
   "km": 65,
   "hybrid": "na",
   "desc": "",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8900487",
   "lastReal": "2026-12-06"
  },
  {
@@ -436,7 +447,7 @@
   "hybrid": "na",
   "desc": "",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8915078",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
   "lastReal": "2026-12-06"
  }
 ]
