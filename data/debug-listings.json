@@ -1,41 +1,147 @@
 {
- "date": "26.12.2026",
+ "date": "27.12.2026",
  "gemini": [
   {
-   "title": "מנהל/ת מערכות מידע - דימונה",
-   "company": "תיגבור חברה ארצית לשרותי כ\"א",
-   "location": "דימונה",
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9930772"
+   "title": "מנהל/ת מערכות מידע (Hands-on)",
+   "company": "תיגבור 1",
+   "location": "שער הגולן",
+   "url": "https://www.drushim.co.il/job/39289229/cab41a18/"
   },
   {
-   "title": "מנהל.ת מערכות מידע לחברה ברמת חובב (תמירה)(915629)",
-   "company": "ToTali",
-   "location": "נאות חובב",
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9956463"
+   "title": "IT Manager",
+   "company": "Regulus",
+   "location": "טירת כרמל",
+   "url": "https://il.linkedin.com/jobs/view/it-manager-at-regulus-4503394773"
   },
   {
-   "title": "מנהל/ת מערכות מידע - דימונה",
-   "company": "תיגבור חברה ארצית לשרותי כ\"א",
-   "location": "דימונה",
-   "url": "https://www.jobmaster.co.il/jobs/?q=%D7%9E%D7%A0%D7%94%D7%9C%2F%D7%AA+%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA+%D7%9E%D7%99%D7%93%D7% מידע"
+   "title": "מנהל/ת מערכות מידע ו AI",
+   "company": "דנה הייט שירותי גיוס ומשא\"ב",
+   "location": "חיפה",
+   "url": "https://www.drushim.co.il/job/39343550/d53ed5cd/"
+  },
+  {
+   "title": "מנהל/ת יישומים ודאטה",
+   "company": "שמרית אילן -גיוס והשמה",
+   "location": "קיסריה",
+   "url": "https://www.drushim.co.il/job/39486734/97d85ea3/"
+  },
+  {
+   "title": "מנהל/ת מערכות מידע",
+   "company": "חברה חסויה",
+   "location": "עפולה",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813"
+  },
+  {
+   "title": "מנהל/ת מערכות מידע",
+   "company": "חברה חסויה",
+   "location": "טבריה",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948761"
+  },
+  {
+   "title": "מנהל/ת מערכות מידע",
+   "company": "וי.קונקט",
+   "location": "עפולה",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954555"
+  },
+  {
+   "title": "מנהל/ת יישומים ודאטה",
+   "company": "השועלה",
+   "location": "הרצליה",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025"
+  },
+  {
+   "title": "IT Information Systems Manager",
+   "company": "חברה חסויה",
+   "location": "תל אביב",
+   "url": "https://www.drushim.co.il/job/39502124/e6a67bd3/"
+  },
+  {
+   "title": "מנהל /ת מערכות מידע",
+   "company": "יוניברסל משאיות ישראל בע\"מ",
+   "location": "ראשון לציון",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938987"
   }
  ],
  "pageChecks": [
   {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9930772",
-   "title": "מנהל/ת מערכות מידע - דימונה",
-   "location": "דימונה",
+   "url": "https://www.drushim.co.il/job/39289229/cab41a18/",
+   "title": "מנהל/ת מערכות מידע (Hands-on)",
+   "location": "שער הגולן",
    "status": 200,
-   "pageTitle": "",
-   "locationLine": "למפעל באזור דימונה דרוש/ה מנהל/ת מערכות מידע"
+   "pageTitle": "מנהל/ת מערכות מידע ו AI",
+   "locationLine": ""
   },
   {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9956463",
-   "title": "מנהל.ת מערכות מידע לחברה ברמת חובב (תמירה)(915629)",
-   "location": "נאות חובב",
+   "url": "https://www.drushim.co.il/job/39343550/d53ed5cd/",
+   "title": "מנהל/ת מערכות מידע ו AI",
+   "location": "חיפה",
    "status": 200,
-   "pageTitle": "",
-   "locationLine": "מיקום: נאות חובב"
+   "pageTitle": "מנהל/ת מערכות מידע ובקרה",
+   "locationLine": ""
+  },
+  {
+   "url": "https://www.drushim.co.il/job/39486734/97d85ea3/",
+   "title": "מנהל/ת יישומים ודאטה",
+   "location": "קיסריה",
+   "status": 200,
+   "pageTitle": "מנהל/ת יישומים ודאטה",
+   "locationLine": ""
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
+   "title": "מנהל/ת מערכות מידע",
+   "location": "עפולה",
+   "status": 200,
+   "pageTitle": "מנהל/ת מערכות מידע גלובלי",
+   "locationLine": "מיקום המשרה: עפולה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948761",
+   "title": "מנהל/ת מערכות מידע",
+   "location": "טבריה",
+   "status": 200,
+   "pageTitle": "מנהל /ת מחלקת מערכות מידע עבור ארגון מוביל",
+   "locationLine": "מיקום המשרה: טבריה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954555",
+   "title": "מנהל/ת מערכות מידע",
+   "location": "עפולה",
+   "status": 200,
+   "pageTitle": "למפעל מזון באזור עפולה דרוש /ה ראש /ת צוות פיתוח ואפליקציות",
+   "locationLine": "מיקום המשרה: עפולה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
+   "title": "מנהל/ת יישומים ודאטה",
+   "location": "הרצליה",
+   "status": 200,
+   "pageTitle": "מנהל /ת יישומים ודאטה - 588889",
+   "locationLine": "מיקום המשרה: קיסריה"
+  },
+  {
+   "url": "https://www.drushim.co.il/job/39502124/e6a67bd3/",
+   "title": "IT Information Systems Manager",
+   "location": "תל אביב",
+   "status": 200,
+   "pageTitle": "IT & Information Systems Manager",
+   "locationLine": ""
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938987",
+   "title": "מנהל /ת מערכות מידע",
+   "location": "ראשון לציון",
+   "status": 200,
+   "pageTitle": "מנהל /ת טכנולוגיות ומערכות מידע",
+   "locationLine": "מיקום המשרה: ראשון לציון"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
+   "title": "מנהל/ת מערכות מידע גלובלי",
+   "location": "עפולה",
+   "status": 200,
+   "pageTitle": "מנהל/ת מערכות מידע גלובלי",
+   "locationLine": "מיקום המשרה: עפולה"
   },
   {
    "url": "https://www.drushim.co.il/job/39225009/e7a2d717/",
@@ -46,60 +152,20 @@
    "locationLine": ""
   },
   {
-   "url": "https://www.drushim.co.il/job/39343550/d53ed5cd/",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
    "title": "מנהל/ת יישומים ודאטה",
    "location": "קיסריה",
-   "status": 200,
-   "pageTitle": "מנהל/ת מערכות מידע ובקרה",
-   "locationLine": ""
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
-   "title": "מנהל /ת יישומים ודאטה",
-   "location": "הרצליה/יקום/פרדס חנה כרכור/קיסריה",
    "status": 200,
    "pageTitle": "מנהל /ת יישומים ודאטה - 588889",
    "locationLine": "מיקום המשרה: קיסריה"
   },
   {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954844",
-   "title": "עוזר/ת למנהל מערכות מידע, ERP, תשתיות ו-AI",
-   "location": "עכו",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939610",
+   "title": "מנהל/ת מערכות מידע ואבטחת מידע",
+   "location": "יקנעם עילית",
    "status": 200,
-   "pageTitle": "",
-   "locationLine": "דרושים לפי אזור"
-  },
-  {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947330",
-   "title": "לחברה מובילה באזור השפלה דרוש/ה מנהל/ת מערכות מידע ו-IT",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "",
-   "locationLine": "דרושים לחברה מובילה באזור השפלה דרוש/ה מנהל/ת מערכות מידע ו-IT"
-  },
-  {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954713",
-   "title": "למפעל מוביל באזור שער הגולן דרוש/ה מנהל/ת מערכות מידע (Hands-on)!",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "",
-   "locationLine": "דרושים למפעל מוביל באזור שער הגולן דרוש/ה מנהל/ת מערכות מידע (Hands-on)!"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8822939",
-   "title": "מנהל /ת מערכות מידע, חולון",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "מנהל /ת מערכות מידע, חולון",
-   "locationLine": "מיקום המשרה: חולון"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8819358",
-   "title": "לחברה מובילה בתחומה דרוש /ה מנהל /ת מערכות מידע",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "לחברה מובילה בתחומה דרוש /ה מנהל /ת מערכות מידע",
-   "locationLine": "מיקום המשרה: חולון"
+   "pageTitle": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
+   "locationLine": "מיקום המשרה: יקנעם עילית"
   },
   {
    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954410",
@@ -118,12 +184,123 @@
    "locationLine": "מיקום המשרה: אשקלון"
   },
   {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
-   "title": "מנהל/ת מערכות מידע גלובלי",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8927897",
+   "title": "מנהל/ת אפליקציות גלובלי",
    "location": "לא צוין",
    "status": 200,
-   "pageTitle": "מנהל/ת מערכות מידע גלובלי",
-   "locationLine": "מיקום המשרה: עפולה"
+   "pageTitle": "מנהל/ת אפליקציות גלובלי",
+   "locationLine": "מיקום המשרה: בית שמש"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8904642",
+   "title": "business applications manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "business applications manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942400",
+   "title": "מנהל /ת מערכות מידע",
+   "location": "אור עקיבא",
+   "status": 200,
+   "pageTitle": "מנהל /ת מערכות מידע",
+   "locationLine": "מיקום המשרה: אור עקיבא ו דימונה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925267",
+   "title": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
+   "location": "פתח תקווה",
+   "status": 200,
+   "pageTitle": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
+   "locationLine": "מיקום המשרה: פתח תקווה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8914934",
+   "title": "מנהל /ת מערכות מידע - דימונה",
+   "location": "לא צוין",
+   "status": 200,
+   "closed": "לא אקטואלית"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
+   "title": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
+   "location": "ראש העין",
+   "status": 200,
+   "pageTitle": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
+   "locationLine": "מיקום המשרה: ראש העין"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877902",
+   "title": "IT Information Systems Manager",
+   "location": "נתניה",
+   "status": 200,
+   "pageTitle": "IT Information Systems Manager",
+   "locationLine": "מיקום המשרה: נתניה"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921084",
+   "title": "IT Manager",
+   "location": "Petah Tikva",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Petah Tikva"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
+   "title": "IT Manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944790",
+   "title": "IT Manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948909",
+   "title": "IT Manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
+   "title": "IT Manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8915078",
+   "title": "IT Manager",
+   "location": "Tel Aviv",
+   "status": 200,
+   "pageTitle": "IT Manager",
+   "locationLine": "Location: Tel Aviv-Yafo"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8822939",
+   "title": "מנהל /ת מערכות מידע, חולון",
+   "location": "לא צוין",
+   "status": 200,
+   "pageTitle": "מנהל /ת מערכות מידע, חולון",
+   "locationLine": "מיקום המשרה: חולון"
+  },
+  {
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8819358",
+   "title": "לחברה מובילה בתחומה דרוש /ה מנהל /ת מערכות מידע",
+   "location": "לא צוין",
+   "status": 200,
+   "pageTitle": "לחברה מובילה בתחומה דרוש /ה מנהל /ת מערכות מידע",
+   "locationLine": "מיקום המשרה: חולון"
   },
   {
    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954802",
@@ -134,12 +311,12 @@
    "locationLine": "מיקום המשרה: מודיעין מכבים רעות"
   },
   {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8927897",
-   "title": "מנהל/ת אפליקציות גלובלי",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877946",
+   "title": "סמנכ\"ל /ית מערכות מידע וטכנולוגיה ( CIO )",
    "location": "לא צוין",
    "status": 200,
-   "pageTitle": "מנהל/ת אפליקציות גלובלי",
-   "locationLine": "מיקום המשרה: בית שמש"
+   "pageTitle": "סמנכ\"ל /ית מערכות מידע וטכנולוגיה ( CIO )",
+   "locationLine": "מיקום המשרה: חיפה"
   },
   {
    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8911657",
@@ -148,14 +325,6 @@
    "status": 200,
    "pageTitle": "דרוש /ה מנהל /ת מערכות מידע",
    "locationLine": "מיקום המשרה: מודיעין מכבים רעות"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8904642",
-   "title": "business applications manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "business applications manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
   },
   {
    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954983",
@@ -174,563 +343,15 @@
    "locationLine": "Location: Tel Aviv-Yafo"
   },
   {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953613",
-   "title": "מנהל/ת יישומים ארגוניים",
-   "location": "תל אביב",
-   "status": 200,
-   "pageTitle": "",
-   "locationLine": "דרושים לפי אזור"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942400",
-   "title": "מנהל /ת מערכות מידע",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "מנהל /ת מערכות מידע",
-   "locationLine": "מיקום המשרה: אור עקיבא ו דימונה"
-  },
-  {
    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8920327",
    "title": "לקבוצת רב-בריח באשקלון דרוש /ה מנהל /ת מערכות מידע",
    "location": "לא צוין",
    "status": 200,
    "pageTitle": "לקבוצת רב-בריח באשקלון דרוש /ה מנהל /ת מערכות מידע",
    "locationLine": "מיקום המשרה: ראשון לציון"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925267",
-   "title": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
-   "locationLine": "מיקום המשרה: פתח תקווה"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8914934",
-   "title": "מנהל /ת מערכות מידע - דימונה",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "מנהל /ת מערכות מידע - דימונה",
-   "locationLine": "מיקום המשרה: דימונה"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
-   "title": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
-   "locationLine": "מיקום המשרה: ראש העין"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939610",
-   "title": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
-   "locationLine": "מיקום המשרה: יקנעם עילית"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877902",
-   "title": "IT Information Systems Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Information Systems Manager",
-   "locationLine": "מיקום המשרה: נתניה"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921084",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Petah Tikva"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944790",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948909",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
-  },
-  {
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8915078",
-   "title": "IT Manager",
-   "location": "לא צוין",
-   "status": 200,
-   "pageTitle": "IT Manager",
-   "locationLine": "Location: Tel Aviv-Yafo"
-  },
-  {
-   "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946029",
-   "title": "דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager",
-   "location": "יקנעם",
-   "status": 200,
-   "pageTitle": "",
-   "locationLine": "דרושים לפי אזור"
   }
  ],
  "sites": {
-  "JobMaster": [
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954673",
-    "texts": [
-     "מכרז פומבי 168/26 מנהל/ת תחום חברה וקהילה במינהלת התחדשות עירונית"
-    ],
-    "block": "tive')},250)\"> מאפייני משרה דרושים מנהל מערכות מידע דרושים מנהל מערכות מידע נמצאו 31 משרות 31 מכרז פומבי 168/26 מנהל/ת תחום חברה וקהילה במינהלת התחדשות עירונית עיריית כפר סבא כפר סבא משרה מלאה מכרז פומבי 168/26 מנהל/ת תח"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954662",
-    "texts": [
-     "מכרז פומבי 171/26 מזכיר/ת מינהל חינוך"
-    ],
-    "block": "ים, בעלי נכסים, תושבים וכדומה) • עבודה בשעות בלתי שגרתיות (כנסי תושבים וכו&rsquo;) הגש מועמדות שמור למועדפים משרות נוספות מכרז פומבי 171/26 מזכיר/ת מינהל חינוך עיריית כפר סבא כפר סבא משרה מלאה מכרז פומבי 171/26 מזכיר/ת מ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946821",
-    "texts": [
-     "מכרז פומבי 165/26 מנהל/ת מדור מכרזים ומזכיר/ת רכש ומכרזים"
-    ],
-    "block": "ובה • ניסיון במגזר ציבורי – יתרון • היכרות עם תוכנות ה- OFFICE הגש מועמדות שמור למועדפים משרות נוספות מכרז פומבי 165/26 מנהל/ת מדור מכרזים ומזכיר/ת רכש ומכרזים עיריית כפר סבא כפר סבא משרה מלאה מכרז פומבי 165/26 מנהל/ת מד"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947178",
-    "texts": [
-     "מנהל/ת מחלקת כ\"א חינוך, אגף ההון האנושי, מכרז מס&rsquo; 548/26"
-    ],
-    "block": "ל משימה אחרת שתידרש ע\"י מנהלת המחלקה בתחום הרחב של העיסוק הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת מחלקת כ\"א חינוך, אגף ההון האנושי, מכרז מס&rsquo; 548/26 עיריית חדרה חדרה , חריש משרה מלאה בהתאם לסעיף 3 לתקנות העירי"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954844",
-    "texts": [
-     "עוזר/ת למנהל מערכות מידע, ERP, תשתיות ו-AI"
-    ],
-    "block": "רשות. מועד אחרון להגשת המועמדות יום חמישי 12.26 כייא טבת תשפייז עד השעה 12:00 הגש מועמדות שמור למועדפים משרות נוספות עוזר/ת למנהל מערכות מידע, ERP, תשתיות ו-AI חסוי עכו משרה מלאה סיוע וניהול שוטף של מערכות המידע הארגוניו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954370",
-    "texts": [
-     "דרוש/ה אחראי/ת תשתיות מחשוב ותקשורת (Network & Infrastructure Administrator)"
-    ],
-    "block": "רויקטים טכנולוגיים ועבודה צמודה מול מחלקות שונות בארגון. הגש מועמדות שמור למועדפים דרוש/ה אחראי/ת תשתיות מחשוב ותקשורת (Network & Infrastructure Administrator) בנארית בע\"מ כרמיאל משרה מלאה משרה מלאה בכרמיאל | כפיפות למנה"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9930772",
-    "texts": [
-     "מנהל/ת מערכות מידע - דימונה"
-    ],
-    "block": "מיכה במשתמשים, ספקים ותשתיות החברה 🔹 עבודה עם כלי AI מתקדמים 🔹 ידע ושימוש ב- Google Vertex הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת מערכות מידע - דימונה פורסם לפני 37 דקות ע\"י תיגבור חברה ארצית לשרותי כ\"א דימונה מ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947330",
-    "texts": [
-     "לחברה מובילה באזור השפלה דרוש/ה מנהל/ת מערכות מידע ו-IT"
-    ],
-    "block": "ע / מהנדס/ת מערכות מידע/ מהנדס/ת תוכנה תואר שני בתחומי הניהול... הגש מועמדות שמור למועדפים משרות נוספות לחברה מובילה באזור השפלה דרוש/ה מנהל/ת מערכות מידע ו-IT פורסם לפני 2 שעות ע\"י חסוי יבנה משרה מלאה מערכת SAP B1 • תמי"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949150",
-    "texts": [
-     "ראש/ת צוות BI | הובלת צוות BI בארגון מוביל | תפקיד ניהולי"
-    ],
-    "block": "י עבודה • ניהול הקשר מול שותף ה-SAP וחברות מערכות מידע • הפקת דוחות ושאי... הגש מועמדות שמור למועדפים ראש/ת צוות BI | הובלת צוות BI בארגון מוביל | תפקיד ניהולי פורסם לפני 2 שעות ע\"י הילה אהרון H תל אביב יפו משרה מלאה 🚀 "
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9901037",
-    "texts": [
-     "ראש.ת תחום HR & ERP באגף טכנולוגיות מידע"
-    ],
-    "block": "מגייס ראש/ת צוות BI לתפקיד בכיר, משמעותי ובעל השפעה רחבה על פעילות הארגון. ... הגש מועמדות שמור למועדפים משרות נוספות ראש.ת תחום HR & ERP באגף טכנולוגיות מידע פורסם לפני 2 שעות ע\"י מכון ויצמן למדע רחובות משרה מלאה אחריות"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9956463",
-    "texts": [
-     "מנהל.ת מערכות מידע לחברה ברמת חובב (תמירה)(915629)"
-    ],
-    "block": "תוח והטמעת יכולות חדשות. ניהול והובלת צוותי מנהלי פרויקטים, יישום ... הגש מועמדות שמור למועדפים משרות נוספות מנהל.ת מערכות מידע לחברה ברמת חובב (תמירה)(915629) פורסם לפני 3 שעות ע\"י ToTali נאות חובב משרה מלאה משרה: מנהל."
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954713",
-    "texts": [
-     "למפעל מוביל באזור שער הגולן דרוש/ה מנהל/ת מערכות מידע (Hands-on)!"
-    ],
-    "block": ": מלאה תחומי אחריות / משימות: ייזום, סיוע וייעוץ למ... הגש מועמדות שמור למועדפים משרות נוספות למפעל מוביל באזור שער הגולן דרוש/ה מנהל/ת מערכות מידע (Hands-on)! פורסם לפני 3 שעות ע\"י תיגבור חברה ארצית לשרותי כח אדם טבריה "
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9888728",
-    "texts": [
-     "פרויקטור / מיישם בכיר במערכת פריוריטי בפרויקט ERP מורכב"
-    ],
-    "block": "נולוגי משמעותי, הכולל הובלת מערך מערכות המידע והתשתיות הדיגיט... הגש מועמדות שמור למועדפים משרות נוספות פרויקטור / מיישם בכיר במערכת פריוריטי בפרויקט ERP מורכב פורסם לפני 3 שעות ע\"י גטר גרופ פתח תקווה משרה מלאה לחברת גטר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9940681",
-    "texts": [
-     "למפעל מזון באזור באר שבע דרוש/ה אחראי/ת מערכות מידע"
-    ],
-    "block": "תיאור המשרה: הובלת אפיון מפורט של תהליכים עסקיים במודול אחד או י... הגש מועמדות שמור למועדפים משרות נוספות למפעל מזון באזור באר שבע דרוש/ה אחראי/ת מערכות מידע פורסם לפני 3 שעות ע\"י מעדני בשר השוקת בע\"מ אופקים , באר שבע ,"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939197",
-    "texts": [
-     "מיישמ/ת מוביל/ה במערכות מידע ואוטומציה"
-    ],
-    "block": "של המפעל אחריות על פרויקטים לתקשור בין המחלקות השונות במפעל מתן סיוע ותמיכה למ... הגש מועמדות שמור למועדפים משרות נוספות מיישמ/ת מוביל/ה במערכות מידע ואוטומציה פורסם לפני 3 שעות ע\"י המילטון חשמל ואלקטרוניקה בע\"מ מודיעין "
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9922015",
-    "texts": [
-     "מנהל/ת תחום IT ומערכות תשתית- רכבת קלה י-ם"
-    ],
-    "block": "ה מלאה, דינמית ומאתגרת במשרדי החברה במודיעין. אנחנו מחפשים מישהו/י עם אנרג... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת תחום IT ומערכות תשתית- רכבת קלה י-ם פורסם לפני 3 שעות ע\"י לביא - הרכבת הקלה בירושלים ירושלים משר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954677",
-    "texts": [
-     "מכרז פומבי 169/26 מנהל/ת מחלקת החינוך היסודי"
-    ],
-    "block": "{this.classList.remove('active')},250)\"> מאפייני משרה דרושים מנהל יישומים דרושים מנהל יישומים נמצאו 737 משרות 737 מכרז פומבי 169/26 מנהל/ת מחלקת החינוך היסודי עיריית כפר סבא כפר סבא משרה מלאה מכרז פומבי 169/26 מנהל/ת מחל"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955835",
-    "texts": [
-     "דרוש/ה מנהל/ת איכות ובטיחות מזון לחברה מובילה באזור הצפון! - 16000 ש\"ח"
-    ],
-    "block": "עם מתי\"א, המפקח על החנ\"מ והפסג\"ה (פתוח סגלי הורא הגש מועמדות שמור למועדפים משרות נוספות דרוש/ה מנהל/ת איכות ובטיחות מזון לחברה מובילה באזור הצפון! - 16000 ש\"ח חסוי נוף הגליל משרה מלאה לחברה ותיקה ומובילה בתחום יבוא, שיוו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953677",
-    "texts": [
-     "למילובר אקווה דרוש/ה מנהל/ת ייצור"
-    ],
-    "block": "המזון. הדרכת עובדים ומנהלים ובקרה על יישום נהלים בשטח. הובלת תהליכי שיפור מתמיד והפקת דוחות איכות. הגש מועמדות שמור למועדפים למילובר אקווה דרוש/ה מנהל/ת ייצור מילובר חיפה , מעלות תרשיחא , נהריה , עכו משרה מלאה לחברת מילו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9800381",
-    "texts": [
-     "מנהל.ת קשרי אדריכלים תותח.ית לחברה בתחום הריהוט והמטבחים"
-    ],
-    "block": "ון להגשת המועמדות יום חמישי 12.26 כייא טבת תשפייז עד השעה 12:00 הגש מועמדות שמור למועדפים משרות נוספות מנהל.ת קשרי אדריכלים תותח.ית לחברה בתחום הריהוט והמטבחים חסוי תל אביב יפו משרה מלאה לחברה מובילה דרוש.ה מנהל.ת קשרי א"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955842",
-    "texts": [
-     "דרוש/ה מנהל/ת מרלו\"ג באזור התעשייה ציפורית, נוף הגליל"
-    ],
-    "block": "ק העולמי של החברה תנאים טובים למתאימים ! תן ביס, ארוחות שף, נסיעות לחו\"ל ועוד.. הגש מועמדות שמור למועדפים דרוש/ה מנהל/ת מרלו\"ג באזור התעשייה ציפורית, נוף הגליל חסוי חיפה , כרמיאל , מגדל העמק , נוף הגליל , עפולה משרה מלאה"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9943700",
-    "texts": [
-     "מנהלת מעון יום לגיל הרך"
-    ],
-    "block": "ברה יציבה ומתפתחת סביבת עבודה טובה עבודה לטווח ארוך תנאים טובים למתאימים מיקום: אזור תעשיה ציפורית, נוף הגליל הגש מועמדות שמור למועדפים מנהלת מעון יום לגיל הרך מרכז מריאן לגיל הרך והמשפחה קריית גת משרה מלאה • תיאור התפקי"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9938201",
-    "texts": [
-     "דרוש.ה מנהל.ת עבודה - גמרים לפרויקט מגורים"
-    ],
-    "block": "ושאים שונים o ניהול אירועים ומפגשי הורים o טיפול בבעיות מיוחדות ובפניות הורים הגש מועמדות שמור למועדפים משרות נוספות דרוש.ה מנהל.ת עבודה - גמרים לפרויקט מגורים אל הר הנדסה ובנין בעמ בת ים , לוד , רמת גן , תל אביב יפו משר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9941790",
-    "texts": [
-     "מנהל/ת פרויקטים לתחומי איכות הסביבה- משרה באיזור המרכז - משרה היברידית"
-    ],
-    "block": "ודה, כולל תיעוד פעולות, אירועים ומעקב ביצוע יומי. הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת פרויקטים לתחומי איכות הסביבה- משרה באיזור המרכז - משרה היברידית שר יעוץ והדרכה בע\"מ חולון , פתח תקווה , ראשון לציון , רמת גן"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9938562",
-    "texts": [
-     "דרוש/ה ממונה בטיחות – חברת בניה צומחת | מודיעין"
-    ],
-    "block": "סוכנים והתייעלות אנרגטית. מייעצים למפעלים ברחבי הארץ, מודל העסקה היברידי הגש מועמדות שמור למועדפים משרות נוספות דרוש/ה ממונה בטיחות – חברת בניה צומחת | מודיעין חסוי מודיעין מכבים רעות משרה מלאה חברת נדל\"ן צומחת, עם פעילו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9951795",
-    "texts": [
-     "מנהל/ת פרויקטים ביישום במערכות מידע"
-    ],
-    "block": "י פרויקטים. • ממשק עם משרד העבודה, רשויות מקומיות וגורמי אכיפה. • ריכוז דוחות, תיעוד וניתוח מגמות הגש מועמדות שמור למועדפים מנהל/ת פרויקטים ביישום במערכות מידע פורסם לפני 1 ימים ע\"י חסוי כרמיאל משרה מלאה • הובלת פרויקטים"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953613",
-    "texts": [
-     "מנהל/ת יישומים ארגוניים"
-    ],
-    "block": "יית נתונים, עלייה לאוויר והטמעה, כולל ניהול לוחות זמנים, תקציב, סיכונים ובעלי עניין. • מערכות תומכות מכירה... הגש מועמדות שמור למועדפים מנהל/ת יישומים ארגוניים פורסם לפני 2 ימים ע\"י חסוי תל אביב יפו משרה מלאה אקדמאים ללא"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9941230",
-    "texts": [
-     "מנהל/ת בטיחות בכיר/ה למטה אלקטרה בע\"מ"
-    ],
-    "block": "יות של המשרד, תוך מתן מענה לצרכים העסקיים והתפעוליים של יחידות הארגון. תחומי אחריות מתן מענה... הגש מועמדות שמור למועדפים מנהל/ת בטיחות בכיר/ה למטה אלקטרה בע\"מ פורסם לפני 27 דקות ע\"י אלקטרה בע\"מ אשדוד , הרצליה , פתח תקוו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947777",
-    "texts": [
-     "מנהל/ת ביצוע מיזוג אויר מנוסה"
-    ],
-    "block": "! קבוצת אלקטרה מגייסת מנהל/ת בטיחות בכיר/ה למטה הקבוצה! תיאור התפקיד : אחריות כוללת על ... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת ביצוע מיזוג אויר מנוסה פורסם לפני 27 דקות ע\"י אלקטרה בע\"מ נס ציונה , ראשון לציון , "
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9898164",
-    "texts": [
-     "דרוש/ה מנהל/ת חוזים לאחד הפרויקטים המובילים בקבוצת אלקטרה"
-    ],
-    "block": "מערכות מיזוג אויר באלקטרה M&E תיאור התפקיד : אחריות בשטח ע... הגש מועמדות שמור למועדפים משרות נוספות דרוש/ה מנהל/ת חוזים לאחד הפרויקטים המובילים בקבוצת אלקטרה פורסם לפני 28 דקות ע\"י אלקטרה בע\"מ הרצליה משרה מלאה חברת אלקט"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9906030",
-    "texts": [
-     "מנהל/ת ביצוע מנוסה לתחום החשמל"
-    ],
-    "block": "ות מהגדולים והמורכבים בישראל. התפקיד כולל ליווי משפטי ומסחרי שוטף של הפרויקט מטעם החבר... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת ביצוע מנוסה לתחום החשמל פורסם לפני 28 דקות ע\"י אלקטרה בע\"מ ירושלים , תל אביב יפו משר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9930675",
-    "texts": [
-     "אלקטרה מגייסת מנהל/ת לבניין משרדים בנתניה לחצי משרה"
-    ],
-    "block": "להקמת מערכות חשמל באלקטרה M&E תיאור התפקיד : התפקיד כולל אחריות ... הגש מועמדות שמור למועדפים משרות נוספות אלקטרה מגייסת מנהל/ת לבניין משרדים בנתניה לחצי משרה פורסם לפני 28 דקות ע\"י אלקטרה בע\"מ נתניה משרה חלקית קריירה מש"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9956538",
-    "texts": [
-     "8482רמת גן למוקד טלפוני של פירמת עורכי דין"
-    ],
-    "block": "מגייסת מנהל/ת לבניין משרדים בנתניה- לחצי משרה לנכסי אריאל תיאור התפקיד : ה... הגש מועמדות שמור למועדפים משרות נוספות 8482רמת גן למוקד טלפוני של פירמת עורכי דין פורסם לפני 28 דקות ע\"י AB גיוס והשמה גבעתיים , חולון , פתח ת"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9956535",
-    "texts": [
-     "8482 רמת גן למוקד טלפוני של פירמת עו\"ד העוסק בתחום הגביה דרוש/ה נציג/ת"
-    ],
-    "block": "דרוש/ה נציג/ה; - נמרץ/ת, שירותי/ת ואסרטיבי/ת, ... הגש מועמדות שמור למועדפים משרות נוספות 8482 רמת גן למוקד טלפוני של פירמת עו\"ד העוסק בתחום הגביה דרוש/ה נציג/ת פורסם לפני 29 דקות ע\"י AB גיוס והשמה רמת גן משרה מלאה 8482 מ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9348433",
-    "texts": [
-     "מנהל/ת פרויקטים אגף שיקום קרקעות בחברה ממשלתית"
-    ],
-    "block": "נציג/ת שירות לקוחות וגבייה דרוש/ה נציג/ה; - נמרץ/ת, שירותי/ת ואסרטיבי... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת פרויקטים אגף שיקום קרקעות בחברה ממשלתית פורסם לפני 30 דקות ע\"י החברה לשירותי איכות הסביבה חולון , נאו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9857970",
-    "texts": [
-     "דרוש.ה מנהל/ת הנדסה לחברה מובילה בתחום התעופה והחלל"
-    ],
-    "block": "ist.remove('active')},250)\"> מאפייני משרה דרושים מנהל טכנולוגיות דרושים מנהל טכנולוגיות נמצאו 412 משרות 412 דרוש.ה מנהל/ת הנדסה לחברה מובילה בתחום התעופה והחלל EVYG AEROSPACE אריאל , ברקן , ראש העין משרה מלאה לחברה תעשיי"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952543",
-    "texts": [
-     "דרוש/ה מנהל/ת פרויקט חדשנות טכנולוגית לגיל השלישי – סניף רמת גן"
-    ],
-    "block": "לטווח ארוך תנאים טובים למתאימים מיקום: אזור תעשיה ציפורית, נוף הגליל הגש מועמדות שמור למועדפים דרוש/ה מנהל/ת פרויקט חדשנות טכנולוגית לגיל השלישי – סניף רמת גן עמותת לב זהב - שירותי סיעוד חולון , פתח תקווה , רמת גן , תל א"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952881",
-    "texts": [
-     "מדריכ.ה טכני.ת לסדנא אקדמאית- המסלול האקדמי המכללה למנהל"
-    ],
-    "block": "החברתיות. מנהלים את המפגשים בפועל משרה גמישה, המשלבת עבודת שטח הגש מועמדות שמור למועדפים משרות נוספות מדריכ.ה טכני.ת לסדנא אקדמאית- המסלול האקדמי המכללה למנהל המסלול האקדמי המכללה למינהל ראשון לציון משרה מלאה • אחריות על"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9845171",
-    "texts": [
-     "מנהל.ת פרויקטים לאגף טכנולוגיות מידע"
-    ],
-    "block": "ובנות הגיל השלישי? לסניף של עמותת \"לב זהב\" רמת גן דרוש/ה מנהל/ת פרויקט להובלת מ... הגש מועמדות שמור למועדפים משרות נוספות מנהל.ת פרויקטים לאגף טכנולוגיות מידע פורסם לפני 2 שעות ע\"י מכון ויצמן למדע רחובות משרה מלאה אחריות"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9948082",
-    "texts": [
-     "מנהל/ת משרד ומזכיר/ת מנכ\"ל לחברה טכנולוגית ברחובות"
-    ],
-    "block": "להטמעה, לרבות פרויקטים המשלבים פתרונות ומוצרים של ספקים חיצוניים. ... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת משרד ומזכיר/ת מנכ\"ל לחברה טכנולוגית ברחובות פורסם לפני 3 שעות ע\"י אפקון החזקות בע\"מ רחובות משרה מלאה דרו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9943204",
-    "texts": [
-     "מנהל/ת תחום מרכזי ניסויים לחטיבת טכנולוגיות וחדשנות"
-    ],
-    "block": "עול שוטף של המשרד. • תמיכה אדמיניסטרטיבית שוטפת במנכ\"ל ובהנהלה. •... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת תחום מרכזי ניסויים לחטיבת טכנולוגיות וחדשנות פורסם לפני 3 שעות ע\"י חברת נתיבי איילון בע\"מ ראשון לציון משר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9926643",
-    "texts": [
-     "מנהל/ת טכנולוגיה ומעבדת תהליך"
-    ],
-    "block": "מעה של טכנולוגיות חדשניות בתשתיות תחבורה. התפקיד כולל ניהול ופיתוח של מרכזי הניסויים של... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת טכנולוגיה ומעבדת תהליך פורסם לפני 3 שעות ע\"י טמבור בע\"מ עכו משרה מלאה לחברת טמבור ב"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9926435",
-    "texts": [
-     "מנהל/ת חשבונות לחברה טכנולוגית"
-    ],
-    "block": "ניהול, בקרה ושיפור תהליכי הייצור וקווי הייצור. -הובלת פרויקטים טכנולוגיים ותהליכי התיי... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת חשבונות לחברה טכנולוגית פורסם לפני 4 שעות ע\"י וואן שילוב מערכות בע\"מ כפר סבא , פתח ת"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9951200",
-    "texts": [
-     "לחברה טכנולוגית דרוש/ה מנהל/ת משרד"
-    ],
-    "block": "מלאה. התפקיד כולל ניהול הנהלת חשבונות שוטפת, קליטת חשבוניות ספקים והפקת חשבוניות ... הגש מועמדות שמור למועדפים משרות נוספות לחברה טכנולוגית דרוש/ה מנהל/ת משרד פורסם לפני 4 שעות ע\"י Max Work פתח תקווה משרה מלאה לחברה טכנו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9951209",
-    "texts": [
-     "לחברה טכנולוגית דרוש/ה מנהל/ת חשבונות!!"
-    ],
-    "block": "מגוון, הכולל עבודה מול מנהלים, עובדים וספקים. תיאור התפקיד: מתן מענה אדמיניסט... הגש מועמדות שמור למועדפים משרות נוספות לחברה טכנולוגית דרוש/ה מנהל/ת חשבונות!! פורסם לפני 4 שעות ע\"י Max Work רעננה משרה מלאה לחברה טכנולוג"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9951222",
-    "texts": [
-     "דרוש/ה מנהל/ת חשבונות עד מאזן לחברה טכנולוגית מובילה"
-    ],
-    "block": "השוטפת ועבודה מול גורמים פנימיים וחיצוניים. תיאור התפקיד: ביצוע ... הגש מועמדות שמור למועדפים משרות נוספות דרוש/ה מנהל/ת חשבונות עד מאזן לחברה טכנולוגית מובילה פורסם לפני 4 שעות ע\"י Max Work פתח תקווה משרה מלאה לחברה טכנ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9862017",
-    "texts": [
-     "ONE טכנולוגיות מגייסת מנהל/ת פרויקט לארגון מוביל בירושלים"
-    ],
-    "block": "המשרה אינה היברידית * ניהול שוטף של ספרי הנהלת החשבונות עד ... הגש מועמדות שמור למועדפים משרות נוספות ONE טכנולוגיות מגייסת מנהל/ת פרויקט לארגון מוביל בירושלים פורסם לפני 4 שעות ע\"י וואן פתרונות טכנולוגים ירושלים משרה מל"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954724",
-    "texts": [
-     "Project Manager & Information Systems Analys"
-    ],
-    "block": "ctive')},250)\"> מאפייני משרה דרושים Information Systems Manager דרושים Information Systems Manager נמצאו 5 משרות 5 Project Manager & Information Systems Analys פורסם לפני 3 ימים ע\"י SQLink חיפה משרה מלאה חברה ממשלתי באזו"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952843",
-    "texts": [
-     "Product Growth Designer"
-    ],
-    "block": "התפקיד כולל: ניהול פרויקטים מקצה לקצה, איסוף וניתוח דרישות עסקיות, מיפוי תהליכי עבודה קיימים... הגש מועמדות שמור למועדפים משרות נוספות Product Growth Designer פורסם לפני 3 שעות ע\"י R.Y.B. PLACEMENT AGENCY תל אביב יפו משר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954185",
-    "texts": [
-     "Business Systems Project Manager (Priority ERP)"
-    ],
-    "block": "or upgrade. You&rsquo;ll work on web and mobile and take ideas from a... הגש מועמדות שמור למועדפים משרות נוספות Business Systems Project Manager (Priority ERP) פורסם לפני 3 שעות ע\"י פוליטקס טכנולוגיות קיסריה משרה מלאה Po"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946029",
-    "texts": [
-     "דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager"
-    ],
-    "block": "ions real-time control of their uniforms, c... הגש מועמדות שמור למועדפים משרות נוספות דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager פורסם לפני 4 שעות ע\"י חסוי יקנעם עילית משרה מלאה לחברה ותיקה"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9826755",
-    "texts": [
-     "Priority ERP Project Manager | מנהל/ת פרויקטים ומיישם/ת מערכות מידע"
-    ],
-    "block": "ריות כוללת על מערך ה־IT הארגוני, תשתיות המחשוב, התקשורת ואבטחת... הגש מועמדות שמור למועדפים Priority ERP Project Manager | מנהל/ת פרויקטים ומיישם/ת מערכות מידע פורסם לפני 4 שעות ע\"י מיטרוניקס בע\"מ יזרעאל משרה מלאה כולל נ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9941434",
-    "texts": [
-     "Product Manager – Water & Irrigation Systems"
-    ],
-    "block": "nd implement AI solutions and connectors between Priority and other systems הגש מועמדות שמור למועדפים משרות נוספות Product Manager – Water & Irrigation Systems פורסם לפני 1 שעות ע\"י נטפים חצרים , מגל משרה מלאה עבודה היבר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9935854",
-    "texts": [
-     "Executive office specialist"
-    ],
-    "block": "& Irrigation Systems to join our Corporate Product Management team. The role combines gl... הגש מועמדות שמור למועדפים משרות נוספות Executive office specialist פורסם לפני 2 שעות ע\"י מתאם - לפיתוח משאבי אנוש ירושלים משרה מ"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9934227",
-    "texts": [
-     "Material Sourcing Manager"
-    ],
-    "block": "o make an impact? The American Jewish Joint Distribution Committee (JDC), a leading global ... הגש מועמדות שמור למועדפים משרות נוספות Material Sourcing Manager פורסם לפני 2 שעות ע\"י 2Match קריית גת , רחובות משרה מלאה A g"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9870893",
-    "texts": [
-     "Tender Manager / Project Tendering Manager | Open to International Candidates"
-    ],
-    "block": "c sourcing of direct materials (hands o... הגש מועמדות שמור למועדפים משרות נוספות Tender Manager / Project Tendering Manager | Open to International Candidates פורסם לפני 2 שעות ע\"י פי בי איי אל ייעוץ הנדסי בע\"מ חולון מש"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9945712",
-    "texts": [
-     "Production Planner"
-    ],
-    "block": "o oversee the preparation and management of tenders for major infrastructure and civil engineering... הגש מועמדות שמור למועדפים משרות נוספות Production Planner פורסם לפני 2 שעות ע\"י BioProtect LTD נתניה משרה מלאה Locatio"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9906954",
-    "texts": [
-     "מנהל/ת רכש לחברה גלובלית - תנאים טובים!"
-    ],
-    "block": "ection technology. We offer spacers protecting healthy tissue during radiatio... הגש מועמדות שמור למועדפים משרות נוספות מנהל/ת רכש לחברה גלובלית - תנאים טובים! פורסם לפני 3 שעות ע\"י ג&rsquo;ונס לאנג לאסאל ישראל בע\"מ - JL"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953279",
-    "texts": [
-     "CRM Delivery Manager"
-    ],
-    "block": "vestment management company, helping clients achieve their ambitions through expert property, fa... הגש מועמדות שמור למועדפים משרות נוספות CRM Delivery Manager פורסם לפני 3 שעות ע\"י DigitalHunters הרצליה משרה מלאה A lead"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953605",
-    "texts": [
-     "US Business Operations & Control Manager"
-    ],
-    "block": "elivery Manager to lead large-scale CRM projects and ongoing operations for ... הגש מועמדות שמור למועדפים משרות נוספות US Business Operations & Control Manager פורסם לפני 3 שעות ע\"י חסוי שוהם משרה מלאה בני 50 פלוס , דובר"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9916464",
-    "texts": [
-     "International Key Account & Business Development Manager"
-    ],
-    "block": "oods company with a strong international presence and a reputation for ex... הגש מועמדות שמור למועדפים International Key Account & Business Development Manager פורסם לפני 3 שעות ע\"י אהבה- מעבדות ים המלח שוהם משרה מלאה Wh"
-   },
-   {
-    "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952842",
-    "texts": [
-     "Monetization Operations Manager"
-    ],
-    "block": "lobal name in Dead Sea skincare. Since 1988, we&rsquo;ve been developing and manufact... הגש מועמדות שמור למועדפים משרות נוספות Monetization Operations Manager פורסם לפני 3 שעות ע\"י R.Y.B. PLACEMENT AGENCY תל אביב יפו מש"
-   }
-  ],
   "AllJobs": [
    {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8822939",
@@ -852,6 +473,13 @@
     "block": "השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי .ת תפעול מערכות מידע מיקום המשרה: מספר מקומות חולון תל אביב יפו רמת גן גבעתיים פתח תקו"
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877946",
+    "texts": [
+     "סמנכ\"ל /ית מערכות מידע וטכנולוגיה ( CIO )"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8935973",
     "texts": [
      "ראש אגף מערכות מידע, Cybersecurity ואבטחת מידע - דיסקרטי"
@@ -922,13 +550,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8919454",
-    "texts": [
-     "מנהל/ת פרויקטים טכנולוגיים רוחביים"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8900468",
     "texts": [
      "דרוש /ה סטודנט /ית למערך המחשוב"
@@ -964,16 +585,16 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953021",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949264",
     "texts": [
-     "לפירמת עורכי די דרוש /ה - Personal Services וניהול יישומים ארגוניים"
+     "מנהל /ת פרויקטים ביישום במערכות מידע"
     ],
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949264",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953021",
     "texts": [
-     "מנהל /ת פרויקטים ביישום במערכות מידע"
+     "לפירמת עורכי די דרוש /ה - מטמיע של מערכות מידע לניהול יישומים ארגוניים ( ERP, CRM. MONDY)"
     ],
     "block": ""
    },
@@ -999,13 +620,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8932990",
-    "texts": [
-     "דרוש /ה מנהל /ת פרויקטים בפיתוח עסקי בתחום האפליקציות"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950718",
     "texts": [
      "מנחה /ת יישומים ב-Application Security"
@@ -1016,6 +630,13 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939091",
     "texts": [
      "דרוש /ה מנהל /ת פעילות עסקית ומוצרית (Director)"
+    ],
+    "block": ""
+   },
+   {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8892734",
+    "texts": [
+     "מנהל /ת פיתוח עסקי לחברת הייטק בר\"ג"
     ],
     "block": ""
    },
@@ -1125,6 +746,13 @@
     "block": ""
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958018",
+    "texts": [
+     "Head of Digital Product Management"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950631",
     "texts": [
      "Head of system Architecture | Advanced Vision Imaging Systems"
@@ -1142,13 +770,6 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8729494",
     "texts": [
      "Head of Quality - Electronics Manufacturing Center"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950771",
-    "texts": [
-     "Director of International Ecommerce | מנהל /ת אתרי D2C בינלאומיים | מותג ביוטי | ראשל\"צ"
     ],
     "block": ""
    },
@@ -1391,16 +1012,16 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8782443",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956776",
     "texts": [
-     "Customer Success Manager לתפקיד מפתח עם השפעה וצמיחה"
+     "Cyber Application Security Architecture"
     ],
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8946522",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8782443",
     "texts": [
-     "Administration & Operations Manager"
+     "Customer Success Manager לתפקיד מפתח עם השפעה וצמיחה"
     ],
     "block": ""
    },
@@ -1412,9 +1033,9 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8902686",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958158",
     "texts": [
-     "Business Applications Implementation Engineer"
+     "Business Applications System Analyst- Maternity Leave Cover"
     ],
     "block": ""
    },
@@ -1426,9 +1047,9 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8841838",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958331",
     "texts": [
-     "Business Operations Manager"
+     "Product Manager - Consumer App"
     ],
     "block": ""
    },
@@ -1489,13 +1110,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8914934",
-    "texts": [
-     "מנהל /ת מערכות מידע - דימונה"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
     "texts": [
      "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע"
@@ -1513,6 +1127,13 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881321",
     "texts": [
      "מנהל /ת פרויקטים טכנולוגיים במערכות מידע"
+    ],
+    "block": ""
+   },
+   {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877010",
+    "texts": [
+     "דרוש/ה איש/אשת מערכות ופרויקטים"
     ],
     "block": ""
    },
@@ -1573,13 +1194,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8901588",
-    "texts": [
-     "מנהל /ת חשבונות"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8903275",
     "texts": [
      "system administrator"
@@ -1590,13 +1204,6 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8866970",
     "texts": [
      "מנהל /ת תוכנית שינוי ארגוני-טכנולוגי לארגון ממשלתי בירושלים"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8919538",
-    "texts": [
-     "איש/אשת PMO למחלקת מערכות מידע"
     ],
     "block": ""
    },
@@ -1636,18 +1243,18 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951106",
-    "texts": [
-     "מהנדס /ת מחשוב ומערכות מידע בפקולטה להנדסה אזרחית וסביבתית, JB-2634"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944480",
     "texts": [
      "ראש.ת צוות יישום פיננסי במערכות מידע לחברה תעשייתית - אזור עכו"
     ],
     "block": "שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי .ת צוות יישום פיננסי במערכות מידע לחברה תעשייתית - אזור עכו חברה חסויה מיקום המשרה: מספר מקומות חיפה עכו נהריה סוג משרה: משרה "
+   },
+   {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951106",
+    "texts": [
+     "מהנדס /ת מחשוב ומערכות מידע בפקולטה להנדסה אזרחית וסביבתית, JB-2634"
+    ],
+    "block": ""
    },
    {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950313",
@@ -1657,9 +1264,9 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8708758",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8957908",
     "texts": [
-     "איש תשתיות סיסטם לחברה מובילה בחיפה"
+     "לחברה מובילה בתחום הבנייה דרוש /ה מפתחת פתרונות AI וחדשנות דיגיטלית"
     ],
     "block": ""
    },
@@ -1727,13 +1334,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951114",
-    "texts": [
-     "ניהול משרד ותפעול בחברה בתחום כוח האדם - חיפה"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8899474",
     "texts": [
      "ראש /ת צוות פיתוח ואפליקציות לקבוצה תעשייתית מובילה"
@@ -1762,6 +1362,13 @@
     "block": ""
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8919454",
+    "texts": [
+     "מנהל/ת פרויקטים טכנולוגיים רוחביים"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8904160",
     "texts": [
      "איש סיסטם בכיר/ה"
@@ -1772,13 +1379,6 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8923110",
     "texts": [
      "איש סיסטם בכיר /ה בצפון"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949057",
-    "texts": [
-     "מנהל /ת תשתיות בכיר/ה (Senior system Administrator)"
     ],
     "block": ""
    },
@@ -1818,9 +1418,9 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906651",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944589",
     "texts": [
-     "account executive"
+     "לארגון מוביל דרוש /ה מנהל /ת פרויקטים טכנולוגיים ומנתח /ת מערכות!"
     ],
     "block": ""
    },
@@ -1846,7 +1446,7 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956743",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8957440",
     "texts": [
      "מנהל /ת מערך שירות טכני לחברה מובילה בתל אביב! 28-30K+ רכב צמוד!"
     ],
@@ -1916,13 +1516,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955365",
-    "texts": [
-     "מבקר /ת איכות - שעות נוחות ותנאים מעולים ניתן גם ללא ניסיון"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937376",
     "texts": [
      "Technical Manager"
@@ -1958,9 +1551,9 @@
     "block": "מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי .ת טכני.ת בתחום הרכב והמערכות מיקום המשרה: מרכז סוג משרה: משרה מלאה אנו מגייסים מנהל /ת טכני/ת "
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8901887",
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8909195",
     "texts": [
-     "tech delivery manager"
+     "ראש /ת צוות סיסטם ותשתיות"
     ],
     "block": ""
    },
@@ -1982,13 +1575,6 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8927035",
     "texts": [
      "מנהל /ת ייצור למפעל הפרוקטוזה"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943148",
-    "texts": [
-     "מנהל /ת QA ורגולציה | חברת יבוא במרכז הארץ"
     ],
     "block": ""
    },
@@ -2126,6 +1712,13 @@
     "block": ""
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8936751",
+    "texts": [
+     "IT System Team Lead"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8910760",
     "texts": [
      "it and cyber system team member 2612"
@@ -2147,6 +1740,13 @@
     "block": ""
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8922245",
+    "texts": [
+     "Head of Finance Applications"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939868",
     "texts": [
      "System Administrator"
@@ -2164,13 +1764,6 @@
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8911579",
     "texts": [
      "Manager, SW Engineering- Authentication Team (Idira)"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8902073",
-    "texts": [
-     "incident response manager"
     ],
     "block": ""
    },
@@ -2210,20 +1803,6 @@
     "block": ""
    },
    {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8662722",
-    "texts": [
-     "IT Procurement Contracts Manager"
-    ],
-    "block": ""
-   },
-   {
-    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955525",
-    "texts": [
-     "Marketing & Communications Manager"
-    ],
-    "block": ""
-   },
-   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8935525",
     "texts": [
      "Production Manager"
@@ -2231,9 +1810,23 @@
     "block": ""
    },
    {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958114",
+    "texts": [
+     "IT Project Manager"
+    ],
+    "block": ""
+   },
+   {
     "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943633",
     "texts": [
      "Website Manager - Kamatera.com"
+    ],
+    "block": ""
+   },
+   {
+    "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8591048",
+    "texts": [
+     "Project Manager"
     ],
     "block": ""
    },
@@ -2369,7 +1962,7 @@
     "block": "י העלייה לאוויר הגדרת כללי שימוש ואבטחת מידע בכלי AI, יחד עם הגורמים האחראים בקבוצה מדידת התועלת והרחבת פתרונות שהוכיחו את עצמם לחברות נוספות בקבוצה פרטי המשרה הגשת מועמדות שיתוף מנהל/ת מחלקת יישום מערכות מידע ביטוח כללי"
    },
    {
-    "url": "https://www.drushim.co.il/job/39302643/bdb8acb1/",
+    "url": "https://www.drushim.co.il/job/39302681/0458067c/",
     "texts": [
      "פרטי המשרה",
      "הגשת מועמדות"
@@ -2377,7 +1970,7 @@
     "block": "שיפור תהליכי עבודה מול ממשקים והובלת פרויקטים רוחביים #גורם מאשר לשימוש במערכות ביטוח כללי לפי התפקידים השונים # אחריות על בדיקות קבלה ואישור דרישות פרטי המשרה הגשת מועמדות שיתוף מנהל/ת מחלקת יישום מערכות מידע ביטוח כללי"
    },
    {
-    "url": "https://www.drushim.co.il/job/39302681/0458067c/",
+    "url": "https://www.drushim.co.il/job/39302643/bdb8acb1/",
     "texts": [
      "פרטי המשרה",
      "הגשת מועמדות"
@@ -2430,7 +2023,21 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "גורמים עסקיים. - ניהול תקציב, משאבים, ספקים והתקשרויות בתחום התשתיות. - פיתוח מקצועי של מנהלי הצוותים והעובדים, חניכה, שימור והובלת מצוינות מקצועית. פרטי המשרה הגשת מועמדות שיתוף מנתח/ת מערכות מידע בתחום ה AI – משרה התחל"
+    "block": "גורמים עסקיים. - ניהול תקציב, משאבים, ספקים והתקשרויות בתחום התשתיות. - פיתוח מקצועי של מנהלי הצוותים והעובדים, חניכה, שימור והובלת מצוינות מקצועית. פרטי המשרה הגשת מועמדות שיתוף Director of Product Management - MIS Payo"
+   },
+   {
+    "url": "https://www.drushim.co.il/job/39333689/30237d6e/",
+    "texts": [
+     "פרטי המשרה"
+    ],
+    "block": "y, Engineering, Architecture, Data, Security, Risk and Compliance, and with Product & R&D on dependencies with Payoneer's customer-facing platforms. פרטי המשרה שלח/י באתר החברה שיתוף Director, AI Governance & Responsible"
+   },
+   {
+    "url": "https://www.drushim.co.il/job/39333062/0df4cd46/",
+    "texts": [
+     "פרטי המשרה"
+    ],
+    "block": "ir areas. • Provide executive visibility: Report governance coverage, control effectiveness, incidents, exceptions, and approval times by risk tier. פרטי המשרה שלח/י באתר החברה שיתוף מנתח/ת מערכות מידע בתחום ה AI – משרה "
    },
    {
     "url": "https://www.drushim.co.il/job/39416719/f8c20639/",
@@ -2462,21 +2069,7 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "לקוחות קיימים לצד איתור הזדמנויות חדשות תרגום יכולות טכנולוגיות ודאטה לערך עסקי ומסחרי ממשי שמקדם את הלקוח הובלת תהליכי מכירה ושיח מול מקבלי החלטות פרטי המשרה הגשת מועמדות שיתוף Director of Product Management - MIS Payon"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39333689/30237d6e/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "y, Engineering, Architecture, Data, Security, Risk and Compliance, and with Product & R&D on dependencies with Payoneer's customer-facing platforms. פרטי המשרה שלח/י באתר החברה שיתוף Director, AI Governance & Responsible"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39333062/0df4cd46/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "ir areas. • Provide executive visibility: Report governance coverage, control effectiveness, incidents, exceptions, and approval times by risk tier. פרטי המשרה שלח/י באתר החברה שיתוף ש מנהל/ת יישומים ודאטה שמרית אילן -גי"
+    "block": "לקוחות קיימים לצד איתור הזדמנויות חדשות תרגום יכולות טכנולוגיות ודאטה לערך עסקי ומסחרי ממשי שמקדם את הלקוח הובלת תהליכי מכירה ושיח מול מקבלי החלטות פרטי המשרה הגשת מועמדות שיתוף ש מנהל/ת יישומים ודאטה שמרית אילן -גיוס וה"
    },
    {
     "url": "https://www.drushim.co.il/job/39486734/97d85ea3/",
@@ -2484,7 +2077,15 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "ים, ועבודה צמודה עם היחידות העסקיות, התשתיות והסייבר ניהול צוותי היישומים והדאטה וספקי המימוש והתמיכה: SLA, תוצרים, בדיקות קבלה, עלויות ולוחות זמנים פרטי המשרה הגשת מועמדות שיתוף ח רכז/ת מטה מערכות מידע חברת נמלי ישראל ת"
+    "block": "ים, ועבודה צמודה עם היחידות העסקיות, התשתיות והסייבר ניהול צוותי היישומים והדאטה וספקי המימוש והתמיכה: SLA, תוצרים, בדיקות קבלה, עלויות ולוחות זמנים פרטי המשרה הגשת מועמדות שיתוף Junior / Associate CISOאזור השרון - היברי"
+   },
+   {
+    "url": "https://www.drushim.co.il/job/39516545/56d782f6/",
+    "texts": [
+     "פרטי המשרה",
+     "הגשת מועמדות"
+    ],
+    "block": "הול והובלת תוכניות להעלאת מודעות עובדים (פישינג והנדסה חברתית) וליווי מבדקי חדירות. ניהול פלטפורמה: עבודה שוטפת והטמעת בקרות באמצעות מערכת CISOteria פרטי המשרה הגשת מועמדות שיתוף ח רכז/ת מטה מערכות מידע חברת נמלי ישראל ת"
    },
    {
     "url": "https://www.drushim.co.il/job/39336843/8f68d66a/",
@@ -2515,189 +2116,7 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "י עבודה והטמעת פתרונות AI לשיפור וייעול העבודה. - אחריות על ציוד מחשוב, מדפסות, סורקים וציוד היקפי. - עבודה מול ספקים ונותני שירות וניהול מלאי ציוד. פרטי המשרה הגשת מועמדות שיתוף AI Team Lead Proceed‏ מספר מקומות תל אביב"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39413774/e669855a/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ת תהליכי אינטגרציה והטמעת טכנולוגיות מתקדמות. במסגרת התפקיד נדרשת עבודה מול גורמים עסקיים וטכנולוגיים והובלת פרויקטים משלב האפיון ועד העלייה לייצור. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39217523/04b710a5/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "t והגדלת יכולת האספקה של המערך. - ניהול מדדי ביצוע, הצגת תמונת מצב ניהולית והובלת ועדות היגוי. - ניהול הקשר השוטף מול הלקוחות העסקיים ותיאום ציפיות. פרטי המשרה הגשת מועמדות שיתוף דרוש/ה מנהל/ת Delivery טכנולוגי/ת ! קומפא"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39455631/390af07f/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ת דרוש/ה מנהל/ת פרויקט טכנולוגיות רפואיות לארגון בריאות גדול: הובלת פרויקטים של מערכות רפואיות ו-AI בבתי חולים, מהאפיון מול הצוות הקליני ועד ההטמעה. פרטי המשרה הגשת מועמדות שיתוף מנהל/ת פרויקטים טכנולוגיים Proceed‏ מספר "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39351036/6af15144/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ות עבודה, לצד הובלת תהליכים עסקיים וטכנולוגיים ועבודה מטריציונית מול צוותי פיתוח, בדיקות וגורמים עסקיים, תוך תיאום בין כלל הממשקים המעורבים בפרויקט. פרטי המשרה הגשת מועמדות שיתוף ז מנהל/ת פרויקטים טכנולוגיים זמן אמת פתח "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39289495/c095065b/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "וח והתשתיות, תנהלו את הקשר מול הלקוח ותדאגו שהפרויקט יגיע ליעדו בהצלחה. משרה מלאה, ימים א-ה, 8-17. מיקום: פתח תקווה (צמוד לקניון הגדול והרכבת הקלה). פרטי המשרה הגשת מועמדות שיתוף מנהל/ת פרויקטים טכנולוגיים מדנס סוכנות לב"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39480331/e769f7b5/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "י עבודה, הבנת צרכי המשתמשים, •הגדרת דרישות עסקיות והעברתן לספקים ולצוות היישום והפיתוח, כתיבת מסמכי אפיון עסקיים וטכניים (פונקציונלים), כולל תרשימים פרטי המשרה הגשת מועמדות שיתוף ק מנתח/ת מערכות ומנהל/ת פרויקטים טכנולוגי"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39235421/40758170/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ת שימוש בכלי AI ואוטומציה במקומות המתאימים - בחינת טכנולוגיות חדשות והמלצה על פתרונות שיכולים לתרום להתייעלות, שיפור חוויית הלקוח וקידום יעדי הארגון פרטי המשרה הגשת מועמדות שיתוף דרוש/ה מנהל/ת פרויקט טכנולוגי Mgroup אור "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39246441/539494fb/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "מערכות קיימות, מבני נתונים, ממשקים ואינטגרציות. ניהול תוכנית עבודה, לוחות זמנים, תעדוף, סיכונים וחסמים. תכלול ממשקים וליווי תהליכי פיתוח, QA והטמעה. פרטי המשרה הגשת מועמדות שיתוף חסוי מנהל/ת חשבונות לחברה טכנולוגית בפ\"ת "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39394451/85374eac/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "תשלומים. - הכנת דיווחים תקופתיים לרשויות המס. - השתתפות בתהליכי סגירה חודשיים ושנתיים. - ביצוע בקרות חשבונאיות ומתן מענה שוטף לממשקים השונים בחברה. פרטי המשרה הגשת מועמדות שיתוף מנהל/ת מערך הסעדה לבסיס קריית התקשוב הטכנו"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39267056/49fb5f0d/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "קריית התקשוב הטכנולוגית, תוך אחריות על הפעילות השוטפת, איכות השירות, זמינות המוצרים, שביעות רצון הסועדים ועמידה ביעדים ובסטנדרטים תפעוליים וחוזיים. פרטי המשרה הגשת מועמדות שיתוף חסוי מנהל\\ת תפעול טכנולוגי - חסוי - שוהם 3"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39234794/ac5d0113/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "תית בשוהם, דרוש\\ה מנהל\\ת תפעול. התפקיד כולל עבודת שטח וגם משרד, ניהול צוות טכני, ניהול מלאי ורכש גם בחו\"ל, ניהול טכני של מערכות החברה ועוד משרה מלאה פרטי המשרה הגשת מועמדות שיתוף מ מנהל/ת חשבונות עד מאזן לחברת תקשורת וטכ"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39395021/96cbe883/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "מש דקות הליכה מתחנת הרכבת הקלה. אם אתם מחפשים מקום עבודה יציב לטווח ארוך, המעריך מקצועיות ומעניק עצמאות, אחריות ותנאי עבודה איכותיים נשמח להכיר אתכם פרטי המשרה הגשת מועמדות שיתוף מנהל/ת תחום טכנולוגיה למחלבת תל יוסף תנוב"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39267474/411dfb6f/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "צר מוגמר. אחריות מקצועית לטיפול בחריגים במהלך הייצור- משלב קבלת חלב, ועד לקבלת מוצר סופי. קיום שגרות ניהול וממשקי עבודה עם בעלי תפקידים אחרים במחלבה פרטי המשרה שלח/י באתר החברה שיתוף Director, AI Governance & Responsible"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39479457/11532e85/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "23 שעות לרכבת ישראל דרוש/ה מנהל/ת תחום מומחי טכנולוגיה סייבר OT התפקיד כולל ניהול והובלת התחום לטובת הגנה על תשתיות קריטיות ומערכות ליבה ברכבת ישראל פרטי המשרה שלח/י באתר החברה שיתוף בעל/ת ניסיון בחשמל? הצטרפ/י לעבוד ברכ"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39353525/567214a5/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "א של התקדמות הפרויקט בשטח. ניהול צוות קבלני משנה באתר הפרוייקט. ניהול מס' פרויקטים במקביל. רכב צמוד + תנאים סוציאליים נוספים. משרה מלאה באזור המרכז. פרטי המשרה הגשת מועמדות שיתוף מנהל/ת פרויקט לתחום מערכות ביטחון - HLS א"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39490572/53c5f3cb/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "יד כולל ניהול פרויקטים אינטגרטיביים כולל היבטי תכנון, רכש, תקציב ולו\"ז, ניהול צוותי עבודה וקבלני משנה. משרה מלאה + רכב צמוד + תנאים סוציאליים מלאים. פרטי המשרה הגשת מועמדות שיתוף ד למוסד בטחוני דרוש/ה מנהל/ת פרוייקט פיתו"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39376800/85e5dc9f/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "צוות פרויקט מאתגר, עתיר טכנולוגיה המשלב מספר דצספלינות ממגוון רחב של עולמות תוכן - אווירונאוטיקה, מכניקה, אלקטרוניקה, ניווט, תקשורת, אוויוניקה ועוד. פרטי המשרה הגשת מועמדות שיתוף קניין\\ית רכש IT הפניקס חברה לביטוח ראשון "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39287918/269c61bf/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "הלים ורגולציה וביצוע מעקב ובקרה אחר ההזמנות עבודה שוטפת עם ממשקים פנים ארגוניים (משפטית, כספים, מנהלי מערכים בחטיבה הטכנולוגית, מנהלי פרויקטים, וכו) פרטי המשרה הגשת מועמדות שיתוף טכנולוג/ית מזון למחלבת טרה- החלפה לחל\"ד C"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39335950/6aa97c62/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ולוגיים, חריגות וטיפול בבעיות שורש בתהליכי הייצור • עבודה במשרה מלאה בנתיבות הטעם המיוחד שמחכה לך כאן: • קרן השתלמות • ארוחות • מוצרי חלב במחיר עלות פרטי המשרה הגשת מועמדות שיתוף Product Manager top-soft מספר מקומות בני "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39441058/3f5c5300/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "מוביל במרכז אנחנו מגייסים מנהל/ת מוצר טכנולוגי מנוסה להובלת מוצרים ותהליכים טכנולוגיים מורכבים, משלב גיבוש האסטרטגיה ועד להשקת המוצר ושיפורו המתמשך. פרטי המשרה הגשת מועמדות שיתוף ה ITBP הפניקס ברוקרס פתח תקווה 3-4 שנים מ"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39456923/b97ce05d/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ry, Data ודיגיטל * לזהות צרכים והזדמנויות עסקיות ולהפוך אותם ליוזמות טכנולוגיות * להוביל ולדחוף קדימה תהליכים ושינויים מול היחידה העסקית וארגון ה־IT פרטי המשרה הגשת מועמדות שיתוף אחראי/ת מוקד תמיכה טכנית Elad Software יר"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39487741/3497cb35/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "בדים, מתן משובים מקצועיים והטמעת נהלים ותהליכי עבודה. • הפקת דוחות תפעוליים ועבודה שוטפת מול מנהלי המוקד, צוותים טכנולוגיים, ספקים וממשקים ארגוניים. פרטי המשרה הגשת מועמדות שיתוף חסוי מנהל/ת טכני/ת בתחום הרכב והמערכות - "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39321472/f3f57fac/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "נות מורכבות ומתן מענה לבעיות טכניות. התפקיד כולל גם הדרכות טכנאים ועבודה בפועל ליווי פרויקטים ומתן ייעוץ והכוונה מקצועית בתחומי הטכנולוגיה והמערכות. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך "
+    "block": "י עבודה והטמעת פתרונות AI לשיפור וייעול העבודה. - אחריות על ציוד מחשוב, מדפסות, סורקים וציוד היקפי. - עבודה מול ספקים ונותני שירות וניהול מלאי ציוד. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך "
    },
    {
     "url": "https://www.drushim.co.il/job/39462395/ebc3ffd3/",
@@ -2737,15 +2156,7 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "אכותית לטובת פיתוח תכנים וייעול תהליכים - סיוע למטה המקצועי ביישום תוכניות העבודה השוטפות *משרה מלאה, 8 שעות ביום. לאחר תקופת הכשרה-יום עבודה מהבית. פרטי המשרה הגשת מועמדות שיתוף מנהלת חשבונות עד מאזן עם ידע בחשבשבת לתפק"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39221722/5d0e3c91/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ות עד מאזן מנוסה עם ידע ביבוא ובחשבשבת משרה מלאה 8:00-17:00 בימים א-ה שכר מעולה למתאימ/ה + תנאים מעולים סביבת עבודה נעימה ועצמאית, קליטה ישירה לחברה פרטי המשרה הגשת מועמדות שיתוף חסוי מנהלת חשבונות בצוות (ידע בשכר יתרון)"
+    "block": "אכותית לטובת פיתוח תכנים וייעול תהליכים - סיוע למטה המקצועי ביישום תוכניות העבודה השוטפות *משרה מלאה, 8 שעות ביום. לאחר תקופת הכשרה-יום עבודה מהבית. פרטי המשרה הגשת מועמדות שיתוף חסוי מנהלת חשבונות בצוות (ידע בשכר יתרון)"
    },
    {
     "url": "https://www.drushim.co.il/job/39369637/609a1cb7/",
@@ -2888,201 +2299,46 @@
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "including Root Cause Analysis (RCA). - Evaluate security tools, lead PoCs, manage the DevSecOps roadmap, and promote Security Champions initiatives. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך "
+    "block": "including Root Cause Analysis (RCA). - Evaluate security tools, lead PoCs, manage the DevSecOps roadmap, and promote Security Champions initiatives. פרטי המשרה הגשת מועמדות שיתוף UX & Marketing Content Writer Plus500 חיפ"
    },
    {
-    "url": "https://www.drushim.co.il/job/39406250/4d6d340a/",
+    "url": "https://www.drushim.co.il/job/39517723/fde9c2e0/",
     "texts": [
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "ongoing professional guidance and support. Collaborate with multiple internal and external stakeholders to ensure efficient and seamless processes. פרטי המשרה הגשת מועמדות שיתוף ראש צוות תגובה ופיתוח סייבר Proceed‏ לוד 5"
+    "block": "for research, ideation, exploration, and content optimization. Proactively identify opportunities to improve existing content and user experiences. פרטי המשרה הגשת מועמדות שיתוף Supplier Allocation Specialist Edikted תל "
    },
    {
-    "url": "https://www.drushim.co.il/job/39329775/2ab242ba/",
+    "url": "https://www.drushim.co.il/job/39257043/c7578804/",
     "texts": [
      "פרטי המשרה",
      "הגשת מועמדות"
     ],
-    "block": "טיביות של בקרות ההגנה • בחינה והטמעה של טכנולוגיות חדשות בעולמות הסייבר וה־AI • עבודה שוטפת מול צוותי IT, ענן, תשתיות וגורמים מקצועיים נוספים בארגון פרטי המשרה הגשת מועמדות שיתוף מנהל.ת סייבר והגנת פרטיות – קבוצת אשטרום "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39316570/3ba29f5f/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ופתרון תקלות אבטחתיות - עמידות והתמצאות במשמעות: בניית תהליכים ופוליסות למניעה, זיהוי ותגובה להפסקות בטחוניות, כולל תוכניות לשחזור ממצבי אסון (BCP) פרטי המשרה הגשת מועמדות שיתוף ה מנהל/ת תשתיות ואבטחת מידע הפניקס ברוקרס "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39456771/b21a6a9f/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "אבטחה גבוהה. התפקיד כולל גם ניהול סיכונים, עמידה בדרישות רגולציה ואחריות על יישום מדיניות אבטחת מידע, הגנה מפני איומים והובלת תגובה לאירועים חריגים. פרטי המשרה הגשת מועמדות שיתוף א מנהל/ת IT ומיישם/ת אבטחת מידע א.ש בינה "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39420538/9120eb63/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "אבטחת מידע לעובדים • שירות ותמיכה: שירות פנים ארגוני ותמיכה ללקוחות החברה בנושאי IT ואבטחת מידע, וניהול התקשרויות עם ספקי טכנולוגיה, IT ואבטחת מידע פרטי המשרה הגשת מועמדות שיתוף Cyber Security GRC Program Manager Payonee"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39501877/c48464e4/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "טים ארגוניים הובלת הטיפול באירועי סייבר, ניהול חולשות ועבודה מול מערך ה־SOC ניהול והרחבת שירותי הסייבר ללקוחות החברה, כולל אבטחת מערכות ומכשור רפואי פרטי המשרה הגשת מועמדות שיתוף מב\"ט אבטחת מידע Elbit Systems יקנעם עילית"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39330896/9acd8e75/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "פול במערכות המידור, מניעת הגישה וציוד הצופן ביחידה גורם מאשר כניסת מבקרים למתקני היחידה יישום ביקורות ובקרות במסגרת הממשק המפעלי ועפ\"י תוכנית העבודה פרטי המשרה הגשת מועמדות שיתוף מנהל/ת אבטחת מידע CISO קבוצת יעל פתח תקוו"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39468741/65dd6f3a/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "מידע - מעורבות וניהול מקצועי של אירועי סייבר ואבטחת מידע בחברות הבנות - הצגת תמונת מצב ניהולית של סיכוני סייבר בפני הנהלות ועבודה מול ממשקים מרובים פרטי המשרה הגשת מועמדות שיתוף F מנהל.ת אבטחת מידע - CISO FMR מחשבים ותוכ"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39336748/cc6fd950/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ניהול ביקורות, סקרי סיכונים, מבדקי חדירות ותהליכי בקרה ומעקב אחר ממצאים • מעקב אחר איומים, מגמות וטכנולוגיות חדשות והתאמת מערך ההגנה של החברה בהתאם פרטי המשרה הגשת מועמדות שיתוף ראש אגף מערכות מידע Cybersecurity ואבטחת מ"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39313454/b10572ea/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "הובלת צוותים מקצועיים וממשקים פנים־ארגוניים. • אפיון צרכים עסקיים ותרגומם לפתרונות טכנולוגיים. • קבלת החלטות, תעדוף משימות והצגת מידע מקצועי להנהלה. פרטי המשרה הגשת מועמדות שיתוף Product Marketing Manager Experis Solutio"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39366920/650e684b/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "he company in industry content as well as drive new researches. Develop and track business development budgets and projections while maximizing ROI. פרטי המשרה הגשת מועמדות שיתוף U.S. State and Local Tax (SALT) Manager ק"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39391430/fc88a390/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "her develop your expertise in U.S. taxation, take on a leadership role, and grow your career as part of a leading global professional services firm. פרטי המשרה הגשת מועמדות שיתוף Tender Manager / Project Tendering Manage"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39356565/a1af4316/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "he preparation and management of tenders for major infrastructure and civil engineering projects, including the Tel Aviv Metropolitan Metro Project. פרטי המשרה הגשת מועמדות שיתוף Senior Product Marketing Manager Payoneer"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39334259/9552e6b1/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "t, product and market expertise, strong PMM craft and practical AI systems, you will help teams focus on the right customers and scale relevant, dif פרטי המשרה שלח/י באתר החברה שיתוף Principal Product Strategy & Operatio"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39333955/b2e5ecf2/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "Platform. • Bring the outcome view into the reviews where the transformation and operations team reports delivery, so leadership sees both together. פרטי המשרה שלח/י באתר החברה שיתוף מ Internal Comms, Employer Brand, Sr."
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39474593/88357a31/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ite and recruiting. Employer brand Develop the employer brand strategy and EVP storytelling with HR; manage careers-page and employer-brand content. פרטי המשרה הגשת מועמדות שיתוף Senior Data Product Manager - Temp positi"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39346191/b874f395/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "rough delivery and adoption Measure product success and value, tracking adoption, usability, efficiency gains, and the impact of shared capabilities פרטי המשרה שלח/י באתר החברה שיתוף Senior Product Manager Payoneer מספר "
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39331504/5a4847a4/",
-    "texts": [
-     "פרטי המשרה"
-    ],
-    "block": "f the job. Operate in a high autonomy environment. Work with a high sense of ownership. Know when to move independently and when to bring others in. פרטי המשרה שלח/י באתר החברה שיתוף Affiliate & Business Development Mana"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39468038/2d568d78/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "ance teams. • Present new business ideas, market insights, and growth recommendations. • Take ownership of projects and ensure successful execution. פרטי המשרה הגשת מועמדות שיתוף מ Office Manager, BD & Corp. Strategy מדי"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39511244/de5d34a8/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "epartment Arrange and coordinate all the departments’ social activities and events (offsite meetings, holiday toasts, birthdays, volunteering, etc.) פרטי המשרה הגשת מועמדות שיתוף Senior Manager, FP&A ברינקס ישראל מספר מק"
-   },
-   {
-    "url": "https://www.drushim.co.il/job/39455992/cdb6dd29/",
-    "texts": [
-     "פרטי המשרה",
-     "הגשת מועמדות"
-    ],
-    "block": "nd develop FP&A analysts and finance team members. • Ensure compliance with internal controls, corporate policies and financial reporting standards. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך "
+    "block": "come up. Monitor supplier performance (QC results, delays, development success) and act on it, including recommending blacklisting or deactivation. פרטי המשרה הגשת מועמדות הצג עוד משרות חברות מובילות חברות מובילות הדרך ה"
    }
   ],
   "LinkedIn": [
    {
-    "url": "https://il.linkedin.com/jobs/view/it-manager-at-innova-4505180589",
+    "url": "https://il.linkedin.com/jobs/view/it-manager-at-regulus-4503394773",
     "texts": [
      "IT Manager"
     ],
     "block": "IT Manager"
    },
    {
-    "url": "https://il.linkedin.com/jobs/view/it-manager-at-regulus-4503394773",
-    "texts": [
-     "IT Manager"
-    ],
-    "block": "IT Manager INNOVA Beit Shemesh לפני ‏3‏ ‏ימים‏ IT Manager"
-   },
-   {
     "url": "https://il.linkedin.com/jobs/view/information-technology-infrastructure-manager-at-amarel-ltd-4503665207",
     "texts": [
      "Information Technology Infrastructure Manager"
     ],
-    "block": "IT Manager Regulus Tirat Karmel הגש מועמדות מוקדמת לפני ‏6‏ ‏ימים‏ Information Technology Infrastructure Manager"
+    "block": "IT Manager Regulus Tirat Karmel הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Information Technology Infrastructure Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/information-technology-infrastructure-manager-at-extreme-4496317492",
     "texts": [
      "Information Technology Infrastructure Manager"
     ],
-    "block": "Information Technology Infrastructure Manager AMAREL LTD North District, Israel מגייסים בפועל לפני ‏5‏ ‏ימים‏ Information Technology Infrastructure Manager"
+    "block": "Information Technology Infrastructure Manager AMAREL LTD North District, Israel מגייסים בפועל לפני ‏6‏ ‏ימים‏ Information Technology Infrastructure Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-%D7%95%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-at-uti-trucks-buses-4506306012",
@@ -3096,7 +2352,7 @@
     "texts": [
      "IT manager"
     ],
-    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏1‏ ‏יום‏ IT manager"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ IT manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/it-system-team-lead-at-cato-networks-4479420003",
@@ -3110,7 +2366,7 @@
     "texts": [
      "IT Team Lead"
     ],
-    "block": "IT System Team Lead Cato Networks Tel Aviv District, Israel מגייסים בפועל לפני ‏1‏ ‏יום‏ IT Team Lead"
+    "block": "IT System Team Lead Cato Networks Tel Aviv District, Israel מגייסים בפועל לפני ‏2‏ ‏ימים‏ IT Team Lead"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/it-and-security-manager-at-scaleops-4488863830",
@@ -3124,7 +2380,14 @@
     "texts": [
      "IT Infrastructure & Cloud Team Lead"
     ],
-    "block": "IT and Security Manager ScaleOps Tel Aviv-Yafo הגש מועמדות מוקדמת לפני ‏4‏ ‏ימים‏ IT Infrastructure & Cloud Team Lead IT Infrastructure & Cloud Team Lead Cellcom Netanya לפני ‏1‏ ‏שבוע‏"
+    "block": "IT and Security Manager ScaleOps Tel Aviv-Yafo הגש מועמדות מוקדמת לפני ‏5‏ ‏ימים‏ IT Infrastructure & Cloud Team Lead"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/it-manager-ai-ops-at-lemonade-4455707658",
+    "texts": [
+     "IT Manager, AI Ops"
+    ],
+    "block": "IT Infrastructure & Cloud Team Lead Cellcom Netanya לפני ‏1‏ ‏שבוע‏ IT Manager, AI Ops IT Manager, AI Ops Lemonade Tel Aviv-Yafo מגייסים בפועל לפני ‏2‏ ‏שבועות‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/ciso-head-of-it-at-five-sigma-ai-claims-management-4501487361",
@@ -3159,7 +2422,7 @@
     "texts": [
      "Group IT Lead"
     ],
-    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏5‏ ‏ימים‏ Group IT Lead"
+    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏6‏ ‏ימים‏ Group IT Lead"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/head-of-mis-at-cloudinary-4484380388",
@@ -3169,32 +2432,32 @@
     "block": "Group IT Lead B2Tech Or Yehuda מגייסים בפועל לפני ‏3‏ ‏שבועות‏ Head of MIS"
    },
    {
+    "url": "https://il.linkedin.com/jobs/view/head-of-mis-at-cloudinary-4484383241",
+    "texts": [
+     "Head of MIS"
+    ],
+    "block": "Head of MIS Cloudinary Ramat Yishai הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Head of MIS"
+   },
+   {
     "url": "https://il.linkedin.com/jobs/view/director-of-it-operations-finance-at-ceragon-networks-4504591035",
     "texts": [
      "Director of IT Operations & Finance"
     ],
-    "block": "Head of MIS Cloudinary Ramat Yishai הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Director of IT Operations & Finance"
+    "block": "Head of MIS Cloudinary Petah Tikva הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Director of IT Operations & Finance"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%99%D7%99%D7%A9%D7%95%D7%9E%D7%99-%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%9C%D7%94%D7%A0%D7%94%D7%9C%D7%94-%D7%94%D7%A8%D7%90%D7%A9%D7%99%D7%AA-50587-at-clalit-health-services-4502102085",
     "texts": [
      "מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587)"
     ],
-    "block": "Director of IT Operations & Finance Ceragon Networks Rosh HaAyin מגייסים בפועל לפני ‏5‏ ‏ימים‏ מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587)"
+    "block": "Director of IT Operations & Finance Ceragon Networks Rosh HaAyin מגייסים בפועל לפני ‏6‏ ‏ימים‏ מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587)"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/information-system-manager-at-finq-israel-4503802096",
     "texts": [
      "Information System Manager"
     ],
-    "block": "מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587) Clalit Health Services Bnei Brak מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Information System Manager"
-   },
-   {
-    "url": "https://il.linkedin.com/jobs/view/director-enterprise-solutions-applications-at-gilat-satellite-networks-4503074149",
-    "texts": [
-     "Director, Enterprise Solutions & Applications"
-    ],
-    "block": "Information System Manager FINQ ISRAEL Tel Aviv-Yafo לפני ‏3‏ ‏ימים‏ Director, Enterprise Solutions & Applications Director, Enterprise Solutions & Applications Gilat Satellite Networks Petah Tikva הגש מועמדות מוקדמת לפנ"
+    "block": "מנהל/ת מחלקת יישומי מידע וארגון להנהלה הראשית (50587) Clalit Health Services Bnei Brak מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Information System Manager Information System Manager FINQ ISRAEL Tel Aviv-Yafo לפני ‏4‏ ‏ימים‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A6%D7%95%D7%95%D7%AA-soc-%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94-%D7%9E%D7%A9%D7%A8%D7%94-%D7%9E%D7%9C%D7%90%D7%94-at-octally-integration-4503813784",
@@ -3211,67 +2474,60 @@
     "block": "IT manager Confidential Tel Aviv District, Israel לפני ‏1‏ ‏שבוע‏ System Administrator"
    },
    {
+    "url": "https://il.linkedin.com/jobs/view/infrastructure-team-leader-245454-at-experis-israel-4504719903",
+    "texts": [
+     "Infrastructure Team Leader - 245454"
+    ],
+    "block": "System Administrator Maof - מעוף Afula מגייסים בפועל לפני ‏5‏ ‏ימים‏ Infrastructure Team Leader - 245454"
+   },
+   {
     "url": "https://il.linkedin.com/jobs/view/cyber-security-and-soc-team-lead-38531-at-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1-mertens-%E2%80%93-%D7%9E%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%9E%D7%9C%D7%9D-%D7%AA%D7%99%D7%9D-4506166926",
     "texts": [
      "Cyber Security and SOC Team Lead (38531)"
     ],
-    "block": "Information Technology Infrastructure Manager AMAREL LTD North District, Israel מגייסים בפועל לפני ‏5‏ ‏ימים‏ Cyber Security and SOC Team Lead (38531)"
+    "block": "Information Technology Infrastructure Manager AMAREL LTD North District, Israel מגייסים בפועל לפני ‏6‏ ‏ימים‏ Cyber Security and SOC Team Lead (38531)"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/security-manger-at-mandarin-oriental-4443335688",
     "texts": [
      "Security Manger"
     ],
-    "block": "Cyber Security and SOC Team Lead (38531) מרטנס | Mertens – מקבוצת מלם תים Center District, Israel הגש מועמדות מוקדמת לפני ‏1‏ ‏יום‏ Security Manger"
+    "block": "Cyber Security and SOC Team Lead (38531) מרטנס | Mertens – מקבוצת מלם תים Center District, Israel הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Security Manger"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/office-manager-at-esh-4503219959",
     "texts": [
      "Office Manager"
     ],
-    "block": "Security Manger Mandarin Oriental Tel Aviv-Yafo מגייסים בפועל לפני ‏6‏ ‏ימים‏ Office Manager"
+    "block": "Security Manger Mandarin Oriental Tel Aviv-Yafo מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Office Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/senior-system-administrator-at-compie-technologies-4505931114",
     "texts": [
      "Senior System Administrator"
     ],
-    "block": "Office Manager esh Tel Aviv District, Israel מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Senior System Administrator"
-   },
-   {
-    "url": "https://il.linkedin.com/jobs/view/it-systems-team-lead-at-cellebrite-4432364361",
-    "texts": [
-     "IT Systems Team Lead"
-    ],
-    "block": "Senior System Administrator Compie Technologies Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ IT Systems Team Lead IT Systems Team Lead Cellebrite Petah Tikva הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏"
-   },
-   {
-    "url": "https://il.linkedin.com/jobs/view/management-information-systems-manager-at-jobsseek-4500663110",
-    "texts": [
-     "Management Information Systems Manager"
-    ],
-    "block": "Management Information Systems Manager"
+    "block": "Office Manager esh Tel Aviv District, Israel מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Senior System Administrator Senior System Administrator Compie Technologies Kiryat Bialik מגייסים בפועל לפני ‏4‏ ‏ימים‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/information-systems-manager-at-rapyd-4486981117",
     "texts": [
      "Information Systems Manager"
     ],
-    "block": "Management Information Systems Manager JobsSeek Rishon LeZion מגייסים בפועל לפני ‏2‏ ‏שבועות‏ Information Systems Manager"
+    "block": "Information Systems Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/business-application-manager-at-edikted-4499254572",
     "texts": [
      "Business Application Manager"
     ],
-    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏1‏ ‏יום‏ Business Application Manager"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ Business Application Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/information-system-team-lead-at-paragon-4498183387",
     "texts": [
      "Information System Team Lead"
     ],
-    "block": "Business Application Manager Edikted Ramat Gan לפני ‏1‏ ‏שבוע‏ Information System Team Lead"
+    "block": "Business Application Manager Edikted Ramat Gan לפני ‏2‏ ‏שבועות‏ Information System Team Lead"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/it-manager-erp-supply-chain-systems-israel-at-motorola-solutions-4501983836",
@@ -3292,21 +2548,28 @@
     "texts": [
      "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות"
     ],
-    "block": "nancial Systems & Technology Team Lead Enlight Renewable Energy Ltd (ENLT) Center District, Israel לפני ‏4‏ ‏ימים‏ מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות"
+    "block": "nancial Systems & Technology Team Lead Enlight Renewable Energy Ltd (ENLT) Center District, Israel לפני ‏5‏ ‏ימים‏ מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/engineering-it-portfolio-manager-at-applied-materials-israel-4491667331",
     "texts": [
      "Engineering IT Portfolio Manager"
     ],
-    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Engineering IT Portfolio Manager"
+    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ Engineering IT Portfolio Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/sap-group-reporting-manager-at-deloitte-4497295862",
     "texts": [
      "SAP Group Reporting Manager"
     ],
-    "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ SAP Group Reporting Manager SAP Group Reporting Manager Deloitte Tel Aviv District, Israel מגייסים בפועל לפני ‏2‏ ‏ימים‏"
+    "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ SAP Group Reporting Manager"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/project-manager-business-systems-analyst-at-extreme-4505927097",
+    "texts": [
+     "Project Manager & Business Systems Analyst"
+    ],
+    "block": "SAP Group Reporting Manager Deloitte Tel Aviv District, Israel מגייסים בפועל לפני ‏3‏ ‏ימים‏ Project Manager & Business Systems Analyst Project Manager & Business Systems Analyst Extreme North District, Israel מגייסים בפ"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/chief-technology-officer-cto-%E2%80%93-%D7%90%D7%9C%D7%98%D7%A9%D7%95%D7%9C%D7%A8-%D7%A9%D7%97%D7%9D-%D7%98%D7%A8%D7%99%D7%99%D7%93-198834-at-altshuler-shaham-4504968967",
@@ -3320,21 +2583,14 @@
     "texts": [
      "Chief Information Security Officer"
     ],
-    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏1‏ ‏יום‏ Chief Information Security Officer Chief"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ Chief Information Security Officer Chief"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/chief-technology-officer-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4506179248",
     "texts": [
      "Chief Technology Officer"
     ],
-    "block": "Director of IT Operations & Finance Ceragon Networks Rosh HaAyin מגייסים בפועל לפני ‏5‏ ‏ימים‏ Chief Technology Officer"
-   },
-   {
-    "url": "https://il.linkedin.com/jobs/view/head-of-mis-at-cloudinary-4484383241",
-    "texts": [
-     "Head of MIS"
-    ],
-    "block": "Head of MIS Cloudinary Ramat Yishai הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Head of MIS"
+    "block": "Director of IT Operations & Finance Ceragon Networks Rosh HaAyin מגייסים בפועל לפני ‏6‏ ‏ימים‏ Chief Technology Officer Chief Technology Officer Ness Technologies | נס טכנולוגיות Herzliya לפני ‏2‏ ‏ימים‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/data-center-director-at-drivenets-4477993458",
@@ -3355,14 +2611,14 @@
     "texts": [
      "Director, Networking AI and HPC Clusters Infrastructure"
     ],
-    "block": "ata Center Manager 2171 Bank Hapoalim בנק הפועלים Center District, Israel מגייסים בפועל לפני ‏4‏ ‏ימים‏ Director, Networking AI and HPC Clusters Infrastructure"
+    "block": "ata Center Manager 2171 Bank Hapoalim בנק הפועלים Center District, Israel מגייסים בפועל לפני ‏5‏ ‏ימים‏ Director, Networking AI and HPC Clusters Infrastructure"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/aws-cloud-infrastructure-manager-%21-at-compie-technologies-4506144694",
     "texts": [
      "AWS Cloud Infrastructure Manager !"
     ],
-    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏5‏ ‏ימים‏ AWS Cloud Infrastructure Manager !"
+    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏6‏ ‏ימים‏ AWS Cloud Infrastructure Manager !"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/chief-technology-officer-at-ileadx-executive-search-4495192258",
@@ -3376,14 +2632,28 @@
     "texts": [
      "Information Systems Manager - 26432"
     ],
-    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏5‏ ‏ימים‏ Information Systems Manager - 26432"
+    "block": "IT Infrastructure manager abra Raanana מגייסים בפועל לפני ‏6‏ ‏ימים‏ Information Systems Manager - 26432"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/it-security-operations-manager-at-sett-4502352577",
+    "texts": [
+     "IT & Security Operations Manager"
+    ],
+    "block": "Information Technology Infrastructure Manager Extreme West Jerusalem מגייסים בפועל לפני ‏3‏ ‏שבועות‏ IT & Security Operations Manager"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/technical-recruiter-at-maof-%D7%9E%D7%A2%D7%95%D7%A3-4506638216",
+    "texts": [
+     "Technical Recruiter"
+    ],
+    "block": "Technical Recruiter"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/ot-ics-security-architect-244533-at-experis-israel-4457226399",
     "texts": [
      "OT/ICS Security Architect - 244533"
     ],
-    "block": "OT/ICS Security Architect - 244533"
+    "block": "Technical Recruiter Maof - מעוף Haifa הגש מועמדות מוקדמת לפני ‏4‏ ‏שעות‏ OT/ICS Security Architect - 244533"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/veterinarian-for-export-departments-at-recruitx-4506143733",
@@ -3397,49 +2667,42 @@
     "texts": [
      "RT Software Engineer | Autonomous Systems"
     ],
-    "block": "Senior System Administrator Compie Technologies Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ RT Software Engineer | Autonomous Systems"
+    "block": "Senior System Administrator Compie Technologies Kiryat Bialik מגייסים בפועל לפני ‏4‏ ‏ימים‏ RT Software Engineer | Autonomous Systems"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/cyber-security-expert-at-commit-4494267670",
     "texts": [
      "Cyber Security Expert"
     ],
-    "block": "RT Software Engineer | Autonomous Systems E2E Solutions IL Hadera לפני ‏6‏ ‏ימים‏ Cyber Security Expert"
+    "block": "RT Software Engineer | Autonomous Systems E2E Solutions IL Hadera לפני ‏1‏ ‏שבוע‏ Cyber Security Expert"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/hardware-manager-at-regulus-4503614026",
     "texts": [
      "Hardware Manager"
     ],
-    "block": "Cyber Security Expert Commit Caesarea מגייסים בפועל לפני ‏3‏ ‏שבועות‏ Hardware Manager"
+    "block": "Cyber Security Expert Commit Caesarea מגייסים בפועל לפני ‏4‏ ‏שבועות‏ Hardware Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/technical-project-manager-at-commit-4505496524",
     "texts": [
      "Technical Project Manager"
     ],
-    "block": "Hardware Manager Regulus Tirat Karmel הגש מועמדות מוקדמת לפני ‏6‏ ‏ימים‏ Technical Project Manager"
+    "block": "Hardware Manager Regulus Tirat Karmel הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Technical Project Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/vessels-applications-communication-administrator-at-zim-integrated-shipping-services-4502110299",
     "texts": [
      "Vessels Applications & Communication Administrator"
     ],
-    "block": "Technical Project Manager Commit Haifa מגייסים בפועל לפני ‏3‏ ‏ימים‏ Vessels Applications & Communication Administrator"
+    "block": "Technical Project Manager Commit Haifa מגייסים בפועל לפני ‏4‏ ‏ימים‏ Vessels Applications & Communication Administrator"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/auv-software-engineer-jb-5548-at-recruitx-4504538338",
     "texts": [
      "AUV Software Engineer JB-5548"
     ],
-    "block": "Vessels Applications & Communication Administrator ZIM Integrated Shipping Services Haifa מגייסים בפועל לפני ‏1‏ ‏שבוע‏ AUV Software Engineer JB-5548"
-   },
-   {
-    "url": "https://il.linkedin.com/jobs/view/analyst-at-zim-integrated-shipping-services-4500915507",
-    "texts": [
-     "Analyst"
-    ],
-    "block": "AUV Software Engineer JB-5548 Recruitx Binyamina - Givat Ada לפני ‏5‏ ‏ימים‏ Analyst Analyst ZIM Integrated Shipping Services Haifa מגייסים בפועל לפני ‏1‏ ‏שבוע‏"
+    "block": "Vessels Applications & Communication Administrator ZIM Integrated Shipping Services Haifa מגייסים בפועל לפני ‏1‏ ‏שבוע‏ AUV Software Engineer JB-5548 AUV Software Engineer JB-5548 Recruitx Binyamina - Givat Ada לפני ‏6‏ "
    },
    {
     "url": "https://il.linkedin.com/jobs/view/master-data-system-analyst-at-delta-galil-industries-4501942442",
@@ -3449,18 +2712,11 @@
     "block": "Master Data System Analyst"
    },
    {
-    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%94%D7%A0%D7%93%D7%A1-%D7%AA-%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%9E%D7%9E%D7%95%D7%97%D7%A9%D7%91%D7%95%D7%AA-at-dexcel-pharma-4503892469",
-    "texts": [
-     "מהנדס/ת תשתיות ממוחשבות"
-    ],
-    "block": "Master Data System Analyst Delta Galil Industries Caesarea הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ מהנדס/ת תשתיות ממוחשבות"
-   },
-   {
     "url": "https://il.linkedin.com/jobs/view/computer-science-at-iec-israel-electric-corporation-%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%97%D7%A9%D7%9E%D7%9C-%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%A2-%D7%9E-4500686686",
     "texts": [
      "Computer Science"
     ],
-    "block": "מהנדס/ת תשתיות ממוחשבות Dexcel Pharma Or Akiva לפני ‏2‏ ‏ימים‏ Computer Science"
+    "block": "Master Data System Analyst Delta Galil Industries Caesarea הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Computer Science"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%90%D7%99%D7%A9-%D7%90%D7%A9%D7%AA-system-%D7%91%D7%9B%D7%99%D7%A8-%D7%94-%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%98%D7%99%D7%91%D7%99%D7%95%D7%AA-at-elbit-systems-israel-4496470656",
@@ -3481,35 +2737,35 @@
     "texts": [
      "Technical Support & IT Infrastructure Specialist (26246)"
     ],
-    "block": "ת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Technical Support & IT Infrastructure Specialist (26246) T"
+    "block": "ת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ Technical Support & IT Infrastructure Specialist (26246)"
    },
    {
-    "url": "https://il.linkedin.com/jobs/view/senior-microsoft-infrastructure-engineer-sccm-at-commit-4495501039",
+    "url": "https://il.linkedin.com/jobs/view/%D7%9E%D7%95%D7%9E%D7%97%D7%94-%D7%99%D7%AA-secops-core-at-elbit-systems-israel-4496470653",
     "texts": [
-     "Senior Microsoft Infrastructure Engineer (SCCM)"
+     "מומחה.ית SecOps Core"
     ],
-    "block": "echnical Support & IT Infrastructure Specialist (26246) Yael Group Tirat HaCarmel מגייסים בפועל לפני ‏4‏ ‏ימים‏ Senior Microsoft Infrastructure Engineer (SCCM)"
+    "block": "Vessels Applications & Communication Administrator ZIM Integrated Shipping Services Haifa מגייסים בפועל לפני ‏1‏ ‏שבוע‏ מומחה.ית SecOps Core מומחה.ית SecOps Core Elbit Systems Israel Haifa District, Israel הגש מועמדות מו"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/lab-support-technical-leader-at-harmonic-4416588547",
     "texts": [
      "Lab Support Technical Leader"
     ],
-    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Lab Support Technical Leader"
+    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ Lab Support Technical Leader"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%92%D7%9F-%D7%9E%D7%9E%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F-%D7%90%D7%91%D7%98%D7%97%D7%AA-%D7%9E%D7%99%D7%93%D7%A2-%D7%95%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-at-rafael-advanced-defense-systems-4494619858",
     "texts": [
      "סגן ממונה ביטחון אבטחת מידע וטכנולוגיות"
     ],
-    "block": "Lab Support Technical Leader Harmonic Caesarea לפני ‏4‏ ‏ימים‏ סגן ממונה ביטחון אבטחת מידע וטכנולוגיות"
+    "block": "Lab Support Technical Leader Harmonic Caesarea לפני ‏5‏ ‏ימים‏ סגן ממונה ביטחון אבטחת מידע וטכנולוגיות"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/configuration-release-manager-at-elbit-systems-israel-4496468624",
     "texts": [
      "Configuration & Release Manager"
     ],
-    "block": "Senior System Administrator Compie Technologies Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ Configuration & Release Manager"
+    "block": "Senior System Administrator Compie Technologies Kiryat Bialik מגייסים בפועל לפני ‏4‏ ‏ימים‏ Configuration & Release Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/incident-response-team-leader-at-elbit-systems-israel-4496470654",
@@ -3530,28 +2786,28 @@
     "texts": [
      "CISO as a Service"
     ],
-    "block": "AI Engineering Manager (AI Ecosystem/Platforms/Solutions) - remote/Tel-Aviv office Micron Technology Hadera מגייסים בפועל לפני ‏4‏ ‏ימים‏ CISO as a Service"
+    "block": "AI Engineering Manager (AI Ecosystem/Platforms/Solutions) - remote/Tel-Aviv office Micron Technology Hadera מגייסים בפועל לפני ‏5‏ ‏ימים‏ CISO as a Service"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/software-team-lead-%E2%80%93-system-qa-at-cisco-4493681789",
     "texts": [
      "Software Team Lead – System QA"
     ],
-    "block": "CISO as a Service abra Haifa District, Israel הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ Software Team Lead – System QA Software Team Lead – System QA Cisco Caesarea מגייסים בפועל לפני ‏1‏ ‏שבוע‏"
+    "block": "CISO as a Service abra Haifa District, Israel מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Software Team Lead – System QA Software Team Lead – System QA Cisco Caesarea מגייסים בפועל לפני ‏1‏ ‏שבוע‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/%D7%A8%D7%90%D7%A9-%D7%AA-%D7%AA%D7%97%D7%95%D7%9D-%D7%9E%D7%91%D7%A6%D7%A2%D7%99%D7%9D-at-rafael-advanced-defense-systems-4484960203",
     "texts": [
      "ראש.ת תחום מבצעים"
     ],
-    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ ראש.ת תחום מבצעים"
+    "block": "מנהל.ת תחום יישום במחלקת מערכות מידע הנדסיות Rafael Advanced Defense Systems Kiryat Bialik הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ ראש.ת תחום מבצעים"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/sw-director-at-harmonic-4459793130",
     "texts": [
      "SW Director"
     ],
-    "block": "AI Engineering Manager (AI Ecosystem/Platforms/Solutions) - remote/Tel-Aviv office Micron Technology Hadera מגייסים בפועל לפני ‏4‏ ‏ימים‏ SW Director SW Director Harmonic Caesarea לפני ‏1‏ ‏שבוע‏"
+    "block": "AI Engineering Manager (AI Ecosystem/Platforms/Solutions) - remote/Tel-Aviv office Micron Technology Hadera מגייסים בפועל לפני ‏5‏ ‏ימים‏ SW Director SW Director Harmonic Caesarea לפני ‏1‏ ‏שבוע‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/import-expert-at-applied-materials-israel-4484388268",
@@ -3565,7 +2821,7 @@
     "texts": [
      "Senior BSP Software Engineer"
     ],
-    "block": "Import Expert Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏18‏ ‏שעות‏ Senior BSP Software Engineer"
+    "block": "Import Expert Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏1‏ ‏יום‏ Senior BSP Software Engineer"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/embedded-software-engineer-246448-at-experis-israel-4503886684",
@@ -3579,14 +2835,14 @@
     "texts": [
      "Senior VLSI Design Engineer"
     ],
-    "block": "Embedded Software Engineer - 246448 Experis Israel Rehovot הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Senior VLSI Design Engineer"
+    "block": "Embedded Software Engineer - 246448 Experis Israel Rehovot הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ Senior VLSI Design Engineer"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/junior-brushless-motor-control-engineer-at-mks-inc-4501154494",
     "texts": [
      "Junior Brushless Motor Control Engineer"
     ],
-    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏1‏ ‏יום‏ Junior Brushless Motor Control Engineer"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ Junior Brushless Motor Control Engineer"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/senior-fpga-team-leader-at-ethosia-4496407518",
@@ -3600,35 +2856,35 @@
     "texts": [
      "BI Systems Analyst"
     ],
-    "block": "Senior FPGA Team Leader Ethosia Nes Ziona הגש מועמדות מוקדמת לפני ‏6‏ ‏ימים‏ BI Systems Analyst"
+    "block": "Senior FPGA Team Leader Ethosia Nes Ziona הגש מועמדות מוקדמת לפני ‏1‏ ‏שבוע‏ BI Systems Analyst"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/full-stack-developer-frontend-oriented-at-applied-materials-israel-4486271205",
     "texts": [
      "Full-Stack Developer (Frontend Oriented)"
     ],
-    "block": "BI Systems Analyst Compie Technologies Rishon LeZion מגייסים בפועל לפני ‏2‏ ‏ימים‏ Full-Stack Developer (Frontend Oriented)"
+    "block": "BI Systems Analyst Compie Technologies Rishon LeZion מגייסים בפועל לפני ‏3‏ ‏ימים‏ Full-Stack Developer (Frontend Oriented)"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/system-engineer-%E2%80%93-hardware-integration-at-yael-korentec-technologies-4493641169",
     "texts": [
      "System Engineer – Hardware Integration"
     ],
-    "block": "Full-Stack Developer (Frontend Oriented) Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏3‏ ‏שבועות‏ System Engineer – Hardware Integration System Engineer – Hardware Integration Yael Korentec Technologies Beer Ya"
+    "block": "Full-Stack Developer (Frontend Oriented) Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏17‏ ‏שעות‏ System Engineer – Hardware Integration System Engineer – Hardware Integration Yael Korentec Technologies Beer Yaa"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/windows-network-manager-at-weizmann-institute-of-science-4502820348",
     "texts": [
      "Windows Network Manager"
     ],
-    "block": "Management Information Systems Manager JobsSeek Rishon LeZion מגייסים בפועל לפני ‏2‏ ‏שבועות‏ Windows Network Manager"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ Windows Network Manager"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/sap-consultant-at-iec-israel-electric-corporation-%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%97%D7%A9%D7%9E%D7%9C-%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%A2-%D7%9E-4499222275",
     "texts": [
      "SAP Consultant"
     ],
-    "block": "Windows Network Manager Weizmann Institute of Science Rehovot מגייסים בפועל לפני ‏6‏ ‏ימים‏ SAP Consultant"
+    "block": "Windows Network Manager Weizmann Institute of Science Rehovot מגייסים בפועל לפני ‏1‏ ‏שבוע‏ SAP Consultant"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/computing-system-integration-tl-at-applied-materials-israel-4503110637",
@@ -3645,25 +2901,32 @@
     "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ 24279 - Junior Oracle Logistics Implementation Specialist"
    },
    {
-    "url": "https://il.linkedin.com/jobs/view/it-operations-associate-at-innova-4505199151",
-    "texts": [
-     "IT Operations Associate"
-    ],
-    "block": "24279 - Junior Oracle Logistics Implementation Specialist QualityAI Ramla לפני ‏2‏ ‏ימים‏ IT Operations Associate"
-   },
-   {
     "url": "https://il.linkedin.com/jobs/view/devops-linux-administrator-at-weizmann-institute-of-science-4502812661",
     "texts": [
      "DevOps Linux Administrator"
     ],
-    "block": "IT Operations Associate INNOVA Beit Shemesh הגש מועמדות מוקדמת לפני ‏3‏ ‏ימים‏ DevOps Linux Administrator DevOps Linux Administrator Weizmann Institute of Science Rehovot מגייסים בפועל לפני ‏6‏ ‏ימים‏"
+    "block": "24279 - Junior Oracle Logistics Implementation Specialist QualityAI Ramla לפני ‏3‏ ‏ימים‏ DevOps Linux Administrator"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/business-intelligence-system-analyst-at-blueprint-software-4505938645",
+    "texts": [
+     "Business Intelligence System Analyst"
+    ],
+    "block": "BI Systems Analyst Compie Technologies Rishon LeZion מגייסים בפועל לפני ‏3‏ ‏ימים‏ Business Intelligence System Analyst"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/system-administrator-at-abra-4499950981",
+    "texts": [
+     "System Administrator"
+    ],
+    "block": "Business Intelligence System Analyst BLUEPRINT SOFTWARE Rishon LeZion לפני ‏3‏ ‏ימים‏ System Administrator System Administrator abra Ashkelon מגייסים בפועל לפני ‏1‏ ‏שבוע‏"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/linux-infrastructure-team-lead-at-discount-bank-%D7%91%D7%A0%D7%A7-%D7%93%D7%99%D7%A1%D7%A7%D7%95%D7%A0%D7%98-4496064807",
     "texts": [
      "Linux & Infrastructure Team Lead"
     ],
-    "block": "Management Information Systems Manager JobsSeek Rishon LeZion מגייסים בפועל לפני ‏2‏ ‏שבועות‏ Linux & Infrastructure Team Lead"
+    "block": "מנהל.ת טכנולוגיות ומערכות מידע UTI trucks & buses Rishon LeZion לפני ‏2‏ ‏ימים‏ Linux & Infrastructure Team Lead"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/citrix-administrator-at-discount-bank-%D7%91%D7%A0%D7%A7-%D7%93%D7%99%D7%A1%D7%A7%D7%95%D7%A0%D7%98-4506187173",
@@ -3677,35 +2940,63 @@
     "texts": [
      "Network Security Team Lead"
     ],
-    "block": "Computing System integration - TL Applied Materials - Israel Rehovot הגש מועמדות מוקדמת לפני ‏4‏ ‏ימים‏ Network Security Team Lead"
+    "block": "Computing System integration - TL Applied Materials - Israel Rehovot הגש מועמדות מוקדמת לפני ‏5‏ ‏ימים‏ Network Security Team Lead"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/communications-information-security-team-lead-at-ness-technologies-%D7%A0%D7%A1-%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%95%D7%AA-4505166004",
     "texts": [
      "Communications & Information Security Team Lead"
     ],
-    "block": "Windows Network Manager Weizmann Institute of Science Rehovot מגייסים בפועל לפני ‏6‏ ‏ימים‏ Communications & Information Security Team Lead"
+    "block": "Windows Network Manager Weizmann Institute of Science Rehovot מגייסים בפועל לפני ‏1‏ ‏שבוע‏ Communications & Information Security Team Lead"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/security-operations-manager-at-jobsseek-4506328853",
+    "texts": [
+     "Security Operations Manager"
+    ],
+    "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ Security Operations Manager"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/team-lead-of-development-and-technology-at-weizmann-institute-of-science-4502807944",
+    "texts": [
+     "Team Lead Of Development and Technology"
+    ],
+    "block": "Security Operations Manager JobsSeek Beer Yaakov הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Team Lead Of Development and Technology Team Lead Of Development and Technology Weizmann Institute of Science Rehovot מגייסים בפועל לפני"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/ai-director-at-nova-ltd-4496276986",
     "texts": [
      "AI Director"
     ],
-    "block": "Management Information Systems Manager JobsSeek Rishon LeZion מגייסים בפועל לפני ‏2‏ ‏שבועות‏ AI Director"
+    "block": "Chief Information Security Officer Rafael Advanced Defense Systems Rishon LeZion מגייסים בפועל לפני ‏5‏ ‏ימים‏ AI Director"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/head-of-web-and-mobile-at-weizmann-institute-of-science-4501650833",
     "texts": [
      "Head of Web and Mobile"
     ],
-    "block": "Citrix Administrator Discount Bank בנק דיסקונט Rishon LeZion הגש מועמדות מוקדמת לפני ‏1‏ ‏יום‏ Head of Web and Mobile"
+    "block": "Citrix Administrator Discount Bank בנק דיסקונט Rishon LeZion הגש מועמדות מוקדמת לפני ‏2‏ ‏ימים‏ Head of Web and Mobile"
    },
    {
     "url": "https://il.linkedin.com/jobs/view/vp-cyber-and-cloud-security-at-cross-river-4499278695",
     "texts": [
      "VP Cyber and Cloud Security"
     ],
-    "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ VP Cyber and Cloud Security VP Cyber and Cloud Security Cross River Jerusalem District, Israel מגייסים בפועל לפני ‏2‏ ‏ש"
+    "block": "Engineering IT Portfolio Manager Applied Materials - Israel Rehovot מגייסים בפועל לפני ‏2‏ ‏שבועות‏ VP Cyber and Cloud Security"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/vp-delivery-at-milestonezero-4493853296",
+    "texts": [
+     "VP Delivery"
+    ],
+    "block": "VP Cyber and Cloud Security Cross River Jerusalem District, Israel מגייסים בפועל לפני ‏2‏ ‏שבועות‏ VP Delivery"
+   },
+   {
+    "url": "https://il.linkedin.com/jobs/view/priority-development-applications-team-lead-%E2%80%93-northern-israel%21-at-one-datai-4503813519",
+    "texts": [
+     "Priority Development & Applications Team Lead – Northern Israel!"
+    ],
+    "block": "VP Delivery MilestoneZero Rishon LeZion לפני ‏4‏ ‏שבועות‏ Priority Development & Applications Team Lead – Northern Israel! Priority Development & Applications Team Lead – Northern Israel! ONE datAI Rishon LeZion הגש מועמ"
    }
   ],
   "Aman": [
@@ -3721,7 +3012,7 @@
     "texts": [
      "משרות AI"
     ],
-    "block": "משרות AI Aman Global גייסו איתנו גייסו איתנו משרות אמן זה המקום והזמן למצוא את המקפצה הבאה שלך לקראת המשרה הנכונה לך. זו לא עוד עבודה, זו הקריירה שלך. אפשרויות חיפוש חיפוש חופשי תת תחום ניתוח מערכות (9 משרות) ניהול פרויק"
+    "block": "משרות AI Aman Global גייסו איתנו גייסו איתנו משרות אמן זה המקום והזמן למצוא את המקפצה הבאה שלך לקראת המשרה הנכונה לך. זו לא עוד עבודה, זו הקריירה שלך. אפשרויות חיפוש חיפוש חופשי תת תחום ניתוח מערכות (8 משרות) ניהול פרויק"
    },
    {
     "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%9e%d7%a0%d7%aa%d7%97-%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%aa%d7%99%d7%a7-%d7%94%d7%a8%d7%a4%d7%95%d7%90%d7%99/",
@@ -3729,7 +3020,7 @@
      "מנתח/ת מערכות לתיק הרפואי",
      "צפה במשרה"
     ],
-    "block": "esforce (2 משרות) ניהול מוצר (1 משרות) יישום (1 משרות) מיקום מרכז (9 משרות) ירושלים (8 משרות) שפלה (2 משרות) כל המשרות הפנויות ( 19 ) מנתח/ת מערכות לתיק הרפואי מערכות מידע מרכז משרה 5464 אנו מחפשים מנתח/ת מערכות מנוסה, ב"
+    "block": "esforce (2 משרות) ניהול מוצר (1 משרות) יישום (1 משרות) מיקום מרכז (8 משרות) ירושלים (8 משרות) שפלה (2 משרות) כל המשרות הפנויות ( 18 ) מנתח/ת מערכות לתיק הרפואי מערכות מידע מרכז משרה 5464 אנו מחפשים מנתח/ת מערכות מנוסה, ב"
    },
    {
     "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%9e%d7%a0%d7%94%d7%9c-%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-2/",
@@ -3764,14 +3055,6 @@
     "block": "הגשה מהירה דרוש/ה מנהל/ת פרויקטים טכנולוגיים בתחום האינטגרציה והטרנספורמציה הדיגיטלית מערכות מידע ירושלים משרה 60224 לארגון ממשלתי גדול ומוביל בירושלים דרוש/ה מנהל/ת פרויקטים טכנולוגיים מנוסה להובלת פרויקטים רוחביים ומור"
    },
    {
-    "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%a8%d7%90%d7%a9-%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%9e%d7%a0%d7%aa%d7%97%d7%99-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95/",
-    "texts": [
-     "דרוש/ה ראש/ת צוות מנתחי מערכות לארגון מוביל בתחום הבריאות",
-     "צפה במשרה"
-    ],
-    "block": "הגשה מהירה דרוש/ה ראש/ת צוות מנתחי מערכות לארגון מוביל בתחום הבריאות מערכות מידע מרכז משרה 60211 לארגון גדול ומוביל בתחום הבריאות דרוש/ה ראש/ת צוות מנתחי מערכות להובלת פרויקטים טכנולוגיים מורכבים בתחום מערכות המידע הרפוא"
-   },
-   {
     "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%9e%d7%a0%d7%94%d7%9c-%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99-bi/",
     "texts": [
      "מנהל/ת פרויקטי BI",
@@ -3802,6 +3085,14 @@
      "צפה במשרה"
     ],
     "block": "הגשה מהירה דרוש/ה מנתח/ת מערכות בכיר/ה לארגון מוביל מערכות מידע שפלה משרה 60083 הזדמנות להשתלב בצוות מנתחי המערכות של תשתיות הדיגיטל בבנק מוביל, בסביבה טכנולוגית מתקדמת, ולהוביל אפיון של מערכות מורכבות ומשמעותיות בארגון."
+   },
+   {
+    "url": "https://www.aman.co.il/careers/%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2/%d7%9e%d7%99%d7%99%d7%a9%d7%9d-%d7%aa-salesforce/",
+    "texts": [
+     "מיישם/ת SALESFORCE",
+     "צפה במשרה"
+    ],
+    "block": "הגשה מהירה מיישם/ת SALESFORCE מערכות מידע ירושלים משרה 60036 למשרד ממשלתי בירושלים דרוש/ה מיישם/ת SALESFORCE •אחריות על יישום, תחזוקה, שיפור והרחבת מערכות קיימות, לצד קידום פתרונות חדשים המבוססים על הפלטפורמה.•התפקיד כול"
    },
    {
     "url": "https://www.aman.co.il/careers/all/page/2/?category=%25d7%259e%25d7%25a2%25d7%25a8%25d7%259b%25d7%2595%25d7%25aa-%25d7%259e%25d7%2599%25d7%2593%25d7%25a2&#038;location&#038;s",
@@ -4173,15 +3464,6 @@
     "url": "https://www.zivabenporat.com/jobs/global-hris-manager",
     "texts": [
      "קרא עוד"
-    ],
-    "block": ""
-   }
-  ],
-  "אמיל": [
-   {
-    "url": "https://emil.co.il/wp-content/uploads/2020/12/new_video.mp4",
-    "texts": [
-     "הסרטון המקורי"
     ],
     "block": ""
    }

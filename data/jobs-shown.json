@@ -1,36 +1,124 @@
 [
  {
+  "title": "מנהל/ת מערכות מידע ו AI",
+  "company": "תיגבור 1",
+  "location": "שער הגולן",
+  "km": 45,
+  "hybrid": "na",
+  "desc": "הובלת מערך מערכות המידע והתשתיות הדיגיטליות במפעל",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39289229/cab41a18/",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "IT Manager",
+  "company": "Regulus",
+  "location": "טירת כרמל",
+  "km": 15,
+  "hybrid": "na",
+  "desc": "ניהול מערכות ה-IT בחברה",
+  "source": "LinkedIn",
+  "url": "https://il.linkedin.com/jobs/view/it-manager-at-regulus-4503394773",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע ובקרה",
+  "company": "דנה הייט שירותי גיוס ומשא\"ב",
+  "location": "חיפה",
+  "km": 25,
+  "hybrid": "na",
+  "desc": "הובלת הדיגיטציה ושילוב פתרונות AI בחברות הקבוצה",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39343550/d53ed5cd/",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל/ת יישומים ודאטה",
+  "company": "שמרית אילן -גיוס והשמה",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "ניהול תחום היישומים הארגוניים והדאטה באגף מערכות המידע",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39486734/97d85ea3/",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע גלובלי",
+  "company": "חברה חסויה",
+  "location": "עפולה",
+  "km": 45,
+  "hybrid": "na",
+  "desc": "ניהול מערכות מידע בחברה תעשייתית גלובלית",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל /ת מחלקת מערכות מידע עבור ארגון מוביל",
+  "company": "חברה חסויה",
+  "location": "טבריה",
+  "km": 45,
+  "hybrid": "yes",
+  "desc": "גיבוש והובלת תוכנית העבודה של מערכות המידע",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948761",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל/ת יישומים ודאטה",
+  "company": "השועלה",
+  "location": "קיסריה",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "ניהול תחום היישומים והדאטה באגף מערכות המידע",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "IT Information Systems Manager",
+  "company": "חברה חסויה",
+  "location": "תל אביב",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "ניהול תשתיות IT, מערכות עסקיות ואבטחת מידע",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39502124/e6a67bd3/",
+  "lastReal": "2026-12-27"
+ },
+ {
+  "title": "מנהל /ת טכנולוגיות ומערכות מידע",
+  "company": "יוניברסל משאיות ישראל בע\"מ",
+  "location": "ראשון לציון",
+  "km": 80,
+  "hybrid": "yes",
+  "desc": "הובלת מערך הטכנולוגיה וה-IT של הארגון",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938987",
+  "lastReal": "2026-12-27"
+ },
+ {
   "title": "מנהל/ת פרויקטים למערכות מידע (עד שנתיים ניסיון)",
   "company": "דנה הייט שירותי גיוס ומשא\"ב",
   "location": "חיפה",
   "km": 25,
   "hybrid": "na",
-  "desc": "הובלת הדיגיטציה ושילוב פתרונות AI בחברות הקבוצה.",
+  "desc": "הובלת הדיגיטציה ושילוב פתרונות AI בקבוצת תעשייה",
   "source": "דרושים",
   "url": "https://www.drushim.co.il/job/39225009/e7a2d717/",
-  "lastReal": "2026-12-26"
+  "lastReal": "2026-12-27"
  },
  {
-  "title": "מנהל/ת מערכות מידע ובקרה",
-  "company": "שמרית אילן -גיוס והשמה",
-  "location": "קיסריה",
-  "km": 12,
+  "title": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
+  "company": "חברה חסויה",
+  "location": "יקנעם",
+  "km": 28,
   "hybrid": "na",
-  "desc": "ניהול תחום היישומים הארגוניים והדאטה באגף מערכות המידע.",
-  "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39343550/d53ed5cd/",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "מנהל /ת יישומים ודאטה",
-  "company": "השועלה",
-  "location": "קיסריה",
-  "km": 12,
-  "hybrid": "na",
-  "desc": "ניהול כולל של תחום היישומים הארגוניים והדאטה בחברה מובילה.",
+  "desc": "ניהול מערך ה-IT, תשתיות ואבטחת מידע בארגון",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
-  "lastReal": "2026-12-26"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939610",
+  "lastReal": "2026-12-27"
  },
  {
   "title": "עוזר/ת למנהל מערכות מידע, ERP, תשתיות ו-AI",
@@ -66,17 +154,6 @@
   "lastReal": "2026-12-26"
  },
  {
-  "title": "למפעל מוביל באזור שער הגולן דרוש /ה מנהל /ת מערכות מידע (Hands-on)!",
-  "company": "",
-  "location": "לא צוין",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954410",
-  "lastReal": "2026-12-26"
- },
- {
   "title": "מנהל /ת מערכות מידע לחברה תעשייתית יצרנית באשקלון",
   "company": "",
   "location": "לא צוין",
@@ -85,17 +162,6 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921861",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "מנהל/ת מערכות מידע גלובלי",
-  "company": "",
-  "location": "עפולה",
-  "km": 45,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
   "lastReal": "2026-12-26"
  },
  {
@@ -154,17 +220,6 @@
   "lastReal": "2026-12-26"
  },
  {
-  "title": "מנהל /ת מערכות מידע - דימונה",
-  "company": "",
-  "location": "לא צוין",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8914934",
-  "lastReal": "2026-12-26"
- },
- {
   "title": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
   "company": "",
   "location": "ראש העין",
@@ -173,17 +228,6 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
-  "company": "",
-  "location": "יקנעם",
-  "km": 28,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939610",
   "lastReal": "2026-12-26"
  },
  {
@@ -209,69 +253,14 @@
   "lastReal": "2026-12-26"
  },
  {
-  "title": "IT Manager",
+  "title": "סמנכ\"ל /ית מערכות מידע וטכנולוגיה ( CIO )",
   "company": "",
-  "location": "Tel Aviv",
-  "km": 65,
+  "location": "חיפה",
+  "km": 25,
   "hybrid": "na",
   "desc": "",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "IT Manager",
-  "company": "",
-  "location": "Tel Aviv",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944790",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "IT Manager",
-  "company": "",
-  "location": "Tel Aviv",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948909",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "IT Manager",
-  "company": "",
-  "location": "Tel Aviv",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "IT Manager",
-  "company": "",
-  "location": "Tel Aviv",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8915078",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager",
-  "company": "",
-  "location": "יקנעם",
-  "km": 28,
-  "hybrid": "na",
-  "desc": "עילית משרה מלאה לחברה ותיקה ומובילה דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע לתפקיד מרכזי, עצמאי ו־Hands-On, הכול",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946029",
-  "lastReal": "2026-12-26"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877946",
+  "lastReal": "2026-12-27"
  }
 ]
