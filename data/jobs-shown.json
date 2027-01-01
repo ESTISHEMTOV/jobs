@@ -1,124 +1,47 @@
 [
  {
-  "title": "סמנכ\"ל/ית מערכות מידע לארגון קמעונאי",
-  "company": "גיא קוניק השמה בכירה",
-  "location": "הוד השרון",
-  "km": 55,
-  "hybrid": "na",
-  "desc": "אחריות על מכלול שרותי מערכות המידע והיישומים הדיגיטליים",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939710",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "לחברה יבואנית בעמק חפר למוצרי טכנולוגיה, דרוש /ה מנהל /ת מערכות מידע",
-  "company": "FLOW",
-  "location": "נתניה",
-  "km": 30,
-  "hybrid": "na",
-  "desc": "אחריות מלאה על ניהול, פיתוח וקידום מערך מערכות המידע וה-IT",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958810",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל /ת טכנולוגיות ומערכות מידע",
-  "company": "יוניברסל משאיות ישראל בע\"מ",
-  "location": "ראשון לציון",
-  "km": 80,
-  "hybrid": "yes",
-  "desc": "הובלת מערך הטכנולוגיה וה-IT של הארגון ותמיכה ביעדים העסקיים",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938987",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל/ת מערכות מידע ו AI",
-  "company": "קשרי תעופה בע\"מ",
-  "location": "תל אביב",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "הובלת המערך הטכנולוגי של החברה, קידום חדשנות ושיפור תהליכים",
-  "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39289229/cab41a18/",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מוביל/ה טכנולוגי/ת ? דרוש/ה סמנכ״ל/ית מערכות מידע",
+  "title": "מנהל/ת מערכות מידע וחדשנות טכנולוגית",
   "company": "חסוי",
-  "location": "כפר סבא",
-  "km": 52,
-  "hybrid": "na",
-  "desc": "אחריות על אסטרטגיית מערכות המידע והיישומים הדיגיטליים",
-  "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39393520/ae696476/",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל /ת יישומים ודאטה",
-  "company": "השועלה",
-  "location": "קיסריה",
-  "km": 12,
-  "hybrid": "na",
-  "desc": "ניהול תחום היישומים הארגוניים והדאטה באגף מערכות המידע",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל /ת מערכות מידע",
-  "company": "קבוצת נישה",
-  "location": "אור עקיבא",
-  "km": 10,
-  "hybrid": "na",
-  "desc": "ניהול ותפעול מערכות מידע, עמידה ביעדי SLA וזמינות מערכות",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942400",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
-  "company": "יערה פיינר-אבחון והשמה",
-  "location": "תל אביב/פתח תקווה",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "אחריות כוללת על מערכות המידע, התשתיות והטכנולוגיה בארגון",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925267",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "מנהל /ת מערכות מידע וחדשנות טכנולוגית 24000 ש\"ח",
-  "company": "חברה חסויה",
   "location": "עמק חפר",
-  "km": 25,
-  "hybrid": "na",
-  "desc": "הובלת המהפכה הטכנולוגית והטמעת פתרונות מתקדמים בתחומי ה-AI",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959209",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "IT & Information Systems Manager",
-  "company": "חברה חסויה",
-  "location": "נתניה",
-  "km": 38,
-  "hybrid": "na",
-  "desc": "Lead and scale IT infrastructure, operations, and business systems",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877902",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "IT Manager",
-  "company": "Regulus",
-  "location": "טירת כרמל",
   "km": 15,
   "hybrid": "na",
-  "desc": "ניהול מערכות ה-IT בחברה",
-  "source": "LinkedIn",
-  "url": "https://il.linkedin.com/jobs/view/it-manager-at-regulus-4503394773",
-  "lastReal": "2026-12-27"
+  "desc": "הובלת מערך מערכות המידע וחדשנות טכנולוגית בחברה גדולה.",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9957879",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע (Hands-on)!",
+  "company": "תיגבור חברה ארצית לשרותי כח אדם",
+  "location": "טבריה/שער הגולן",
+  "km": 28,
+  "hybrid": "na",
+  "desc": "ניהול מערך מערכות המידע והתשתיות הדיגיטליות במפעל מוביל.",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954713",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager",
+  "company": "חסוי",
+  "location": "יקנעם עילית",
+  "km": 28,
+  "hybrid": "na",
+  "desc": "אחריות כוללת על מערך ה־IT הארגוני, תשתיות, תקשורת ואבטחת מידע.",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946029",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת מערכות מידע גלובלי",
+  "company": "חברה חסויה",
+  "location": "יקנעם",
+  "km": 28,
+  "hybrid": "na",
+  "desc": "ניהול מערכות מידע גלובליות בחברה תעשייתית/יצרנית.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8965638",
+  "lastReal": "2027-01-01"
  },
  {
   "title": "מנהל/ת יישומים ודאטה",
@@ -126,54 +49,54 @@
   "location": "קיסריה",
   "km": 12,
   "hybrid": "na",
-  "desc": "ניהול תחום היישומים הארגוניים והדאטה באגף מערכות המידע",
+  "desc": "ניהול תחום היישומים הארגוניים והדאטה באגף מערכות המידע.",
   "source": "דרושים",
   "url": "https://www.drushim.co.il/job/39486734/97d85ea3/",
-  "lastReal": "2026-12-27"
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "מנהל/ת מערכות מידע גלובלי",
-  "company": "חברה חסויה",
-  "location": "עפולה",
-  "km": 45,
+  "title": "מנהל/ת מערכות מידע וטרנספורמציה עסקית (Group CIO)",
+  "company": "Combe",
+  "location": "חדרה",
+  "km": 15,
   "hybrid": "na",
-  "desc": "ניהול מערכות מידע בחברה תעשייתית גלובלית",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8956813",
-  "lastReal": "2026-12-27"
- },
- {
-  "title": "מנהל /ת מחלקת מערכות מידע עבור ארגון מוביל",
-  "company": "חברה חסויה",
-  "location": "טבריה",
-  "km": 45,
-  "hybrid": "yes",
-  "desc": "גיבוש והובלת תוכנית העבודה של מערכות המידע",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948761",
-  "lastReal": "2026-12-27"
- },
- {
-  "title": "IT Information Systems Manager",
-  "company": "חברה חסויה",
-  "location": "תל אביב",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "ניהול תשתיות IT, מערכות עסקיות ואבטחת מידע",
+  "desc": "הובלת שינוי עסקי וטכנולוגי חוצה חברות בקבוצה תעשייתית והנדסית.",
   "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39502124/e6a67bd3/",
-  "lastReal": "2026-12-27"
+  "url": "https://www.drushim.co.il/job/39585648/3e62d5e7/",
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "מנהל/ת פרויקטים למערכות מידע (עד שנתיים ניסיון)",
-  "company": "דנה הייט שירותי גיוס ומשא\"ב",
-  "location": "חיפה",
-  "km": 25,
+  "title": "מנהל /ת יישומים ודאטה",
+  "company": "השועלה",
+  "location": "קיסריה",
+  "km": 12,
   "hybrid": "na",
-  "desc": "הובלת הדיגיטציה ושילוב פתרונות AI בקבוצת תעשייה",
-  "source": "דרושים",
-  "url": "https://www.drushim.co.il/job/39225009/e7a2d717/",
-  "lastReal": "2026-12-27"
+  "desc": "ניהול מערכות ליבה, דאטה, אינטגרציות ופרויקטי ERP ו-CRM.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948025",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "Chief Information Officer (CIO)",
+  "company": "Uvision Group",
+  "location": "עמק חפר",
+  "km": 15,
+  "hybrid": "na",
+  "desc": "הובלת אסטרטגיית מערכות המידע ופעילות ה־IT בקבוצה.",
+  "source": "LinkedIn",
+  "url": "https://il.linkedin.com/jobs/view/chief-information-officer-cio-at-uvision-group-4506228209",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "Chief Information Officer (CIO)",
+  "company": "Hefer Valley Regional Council",
+  "location": "עמק חפר",
+  "km": 15,
+  "hybrid": "na",
+  "desc": "ניהול אסטרטגיית מערכות המידע ופעילות ה־IT באתרים בארץ ובעולם.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8965811",
+  "lastReal": "2027-01-01"
  },
  {
   "title": "דרוש /ה מנהל /ת מערכות מידע ואבטחת מידע - IT Information Security Manager",
@@ -181,109 +104,120 @@
   "location": "יקנעם",
   "km": 28,
   "hybrid": "na",
-  "desc": "ניהול מערך ה-IT, תשתיות ואבטחת מידע בארגון",
+  "desc": "ניהול מערך ה-IT, תשתיות המחשוב, התקשורת ואבטחת המידע.",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939610",
-  "lastReal": "2026-12-27"
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "עוזר/ת למנהל מערכות מידע, ERP, תשתיות ו-AI",
-  "company": "",
-  "location": "עכו",
-  "km": 45,
-  "hybrid": "na",
-  "desc": "משרה מלאה סיוע וניהול שוטף של מערכות המידע הארגוניות, מערכות ה-ERP, ניהול תשתיות ה-IT ושילוב כלי בינה מלאכותית",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954844",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "למפעל מוביל באזור שער הגולן דרוש/ה מנהל/ת מערכות מידע (Hands-on)!",
-  "company": ": מלאה תחומי אחריות / משימות: ייזום, סיו",
-  "location": "לא צוין",
-  "km": 65,
-  "hybrid": "na",
-  "desc": ": מלאה תחומי אחריות / משימות: ייזום, סיוע וייעוץ למ... הגש מועמדות שמור למועדפים משרות נוספות פורסם לפני 3 שעו",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954713",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "מנהל /ת מערכות מידע לחברה תעשייתית יצרנית באשקלון",
-  "company": "",
-  "location": "לא צוין",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921861",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "מנהל/ת אפליקציות גלובלי",
-  "company": "",
-  "location": "לא צוין",
-  "km": 65,
-  "hybrid": "na",
-  "desc": "",
-  "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8927897",
-  "lastReal": "2026-12-26"
- },
- {
-  "title": "מנהל/ת יישומים ארגוניים",
-  "company": "",
+  "title": "מנהל/ת מערכות מידע (מנמ\"ר)",
+  "company": "קשרי תעופה בע״מ",
   "location": "תל אביב",
   "km": 65,
   "hybrid": "na",
-  "desc": "יפו משרה מלאה אקדמאים ללא נסיון אחריות על ליווי, הטמעה, תפעול ושיפור חוויית המשתמש במערכות הארגונ",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953613",
-  "lastReal": "2026-12-26"
+  "desc": "הובלת המערך הטכנולוגי של החברה, חדשנות ושיפור תהליכים.",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39483542/79124c7e/",
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
-  "company": "",
-  "location": "ראש העין",
-  "km": 57,
-  "hybrid": "na",
-  "desc": "",
+  "title": "מנהל /ת טכנולוגיות ומערכות מידע",
+  "company": "יוניברסל משאיות ישראל בע״מ",
+  "location": "ראשון לציון",
+  "km": 80,
+  "hybrid": "yes",
+  "desc": "הובלת מערך הטכנולוגיה וה-IT של הארגון ותמיכה ביעדים העסקיים.",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
-  "lastReal": "2026-12-26"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938987",
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "IT Manager",
-  "company": "",
-  "location": "Petah Tikva",
-  "km": 65,
+  "title": "IT Information Systems Manager",
+  "company": "חברה חסויה",
+  "location": "נתניה",
+  "km": 38,
   "hybrid": "na",
-  "desc": "",
+  "desc": "ניהול תשתיות IT, מערכות עסקיות ותפעול אבטחת מידע.",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921084",
-  "lastReal": "2026-12-26"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877902",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל/ת מערכות מידע ו AI",
+  "company": "Combe",
+  "location": "חדרה",
+  "km": 15,
+  "hybrid": "na",
+  "desc": "הובלת שינוי עסקי וטכנולוגי חוצה חברות, ניהול צוות IT ומערכות מידע.",
+  "source": "דרושים",
+  "url": "https://www.drushim.co.il/job/39289229/cab41a18/",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת מערכות מידע וחדשנות טכנולוגית 24000 ש\"ח",
+  "company": "חברה חסויה",
+  "location": "מועצה אזורית עמק חפר",
+  "km": 12,
+  "hybrid": "na",
+  "desc": "אחריות מלאה על מערך מערכות המידע וה-IT, הובלת פרויקטים וטכנולוגיות AI.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959209",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "לחברה יבואנית בעמק חפר למוצרי טכנולוגיה, דרוש /ה מנהל /ת מערכות מידע",
+  "company": "FLOW",
+  "location": "נתניה",
+  "km": 25,
+  "hybrid": "na",
+  "desc": "ניהול, פיתוח וקידום מערך מערכות המידע וה-IT, חדשנות טכנולוגית ואוטומציה.",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958810",
+  "lastReal": "2027-01-01"
  },
  {
   "title": "סמנכ\"ל /ית מערכות מידע וטכנולוגיה ( CIO )",
-  "company": "",
+  "company": "חברה חסויה",
   "location": "קיסריה",
   "km": 12,
   "hybrid": "na",
-  "desc": "",
+  "desc": "הובלת אסטרטגיית מערכות מידע, טכנולוגיה, data ו-AI, מערכות ליבה ו-ERP.",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877946",
-  "lastReal": "2026-12-27"
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "למפעל מוביל באזור שער הגולן דרוש /ה מנהל /ת מערכות מידע (Hands-on)!",
-  "company": "",
+  "title": "מנהל/ת מערכות מידע - דימונה",
+  "company": "מנהל/ת מערכות מידע עם ראייה עסקית, חשיבה",
   "location": "לא צוין",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "מנהל/ת מערכות מידע עם ראייה עסקית, חשיבה חדשנית ותשוקה לטכנולוגיה. הזדמנות מצוינת להוביל את המהפכה הטכ... הגש ",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9930772",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "לחברה מובילה באזור השפלה דרוש/ה מנהל/ת מערכות מידע ו-IT",
+  "company": "ע / מהנדס/ת מערכות מידע/ מהנדס/ת תוכנה ת",
+  "location": "לא צוין",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "ע / מהנדס/ת מערכות מידע/ מהנדס/ת תוכנה תואר שני בתחומי הניהול... הגש מועמדות שמור למועדפים משרות נוספות פורסם ",
+  "source": "JobMaster",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947330",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "לחברה מובילה בתחומה דרוש /ה מנהל /ת מערכות מידע",
+  "company": "",
+  "location": "תל אביב/פתח תקווה",
   "km": 65,
   "hybrid": "na",
   "desc": "",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960316",
-  "lastReal": "2026-12-28"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8819358",
+  "lastReal": "2027-01-01"
  },
  {
   "title": "מנהל /ת יישומים ודאטה",
@@ -294,7 +228,7 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959588",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
   "title": "מנהל /ת מערכות מידע",
@@ -305,7 +239,7 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960237",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
   "title": "Information Systems Manager",
@@ -316,18 +250,73 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8958911",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
-  "title": "IT Manager",
+  "title": "מנהל/ת אפליקציות גלובלי",
   "company": "",
-  "location": "Tel Aviv",
+  "location": "לא צוין",
   "km": 65,
   "hybrid": "na",
   "desc": "",
   "source": "AllJobs",
-  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906792",
-  "lastReal": "2026-12-28"
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8927897",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת מערכות מידע לחברה מובילה בתחום התשתיות",
+  "company": "",
+  "location": "תל אביב/פתח תקווה",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8925267",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת מערכות מידע ותשתיות- 2 תקנים כוכב יאיר /באר שבע",
+  "company": "",
+  "location": "ראש העין",
+  "km": 57,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859828",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת אפליקציות ומערכות מידע לחברת בנייה באזור השרון",
+  "company": "",
+  "location": "תל אביב",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8935921",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "מנהל /ת פיתוח ודליברי (כפיפות ל- CIO ) - הובלת פיתוח מבוסס AI ומערכות ליבה",
+  "company": "",
+  "location": "תל אביב",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8961743",
+  "lastReal": "2027-01-01"
+ },
+ {
+  "title": "IT Manager",
+  "company": "",
+  "location": "Petah Tikva",
+  "km": 65,
+  "hybrid": "na",
+  "desc": "",
+  "source": "AllJobs",
+  "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8921084",
+  "lastReal": "2027-01-01"
  },
  {
   "title": "IT Manager",
@@ -338,7 +327,7 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944790",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
   "title": "IT Manager",
@@ -349,7 +338,7 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948909",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
   "title": "IT Manager",
@@ -360,7 +349,7 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8918946",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  },
  {
   "title": "IT Manager",
@@ -371,17 +360,6 @@
   "desc": "",
   "source": "AllJobs",
   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8915078",
-  "lastReal": "2026-12-28"
- },
- {
-  "title": "דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע - IT & Information Security Manager",
-  "company": "",
-  "location": "יקנעם",
-  "km": 28,
-  "hybrid": "na",
-  "desc": "עילית משרה מלאה לחברה ותיקה ומובילה דרוש/ה מנהל/ת מערכות מידע ואבטחת מידע לתפקיד מרכזי, עצמאי ו־Hands-On, הכול",
-  "source": "JobMaster",
-  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946029",
-  "lastReal": "2026-12-28"
+  "lastReal": "2027-01-01"
  }
 ]
